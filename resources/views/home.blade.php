@@ -3,6 +3,8 @@
 @section('content')
 
 
+
+
 <div class="container mx-auto p-2 my-48">
     <div class="inline-flex items-center justify-center text-3xl text-white mb-4">
         <svg class="w-6 h-6 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
