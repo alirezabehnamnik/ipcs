@@ -7,9 +7,11 @@
 @tailwind components;
 @tailwind utilities;
 
+@import '../css/slider.css';
+
 @font-face {
     font-family: 'ISans';
-    src: url("../fonts/IRANSansWeb.eot") format("eot"), url("../fonts/IRANSansWeb.woff") format("woff"), url("../fonts/IRANSansWeb.ttf") format("truetype");
+    src: url("./../fonts/IRANSansWeb.eot") format("eot"), url("./../fonts/IRANSansWeb.woff") format("woff"), url("./../fonts/IRANSansWeb.ttf") format("truetype");
 }
 
 body {
@@ -60,6 +62,27 @@ body {
     animation: shakeAnimation 6s ease-in-out infinite;
 }
 
-.h-dvh-90 {
-    height: calc(100dvh - 90px);
+.carousel-text {
+    transition: transform 0.5s ease-in-out;
+}
+.slide-in {
+    transform: translateY(0);
+}
+
+.slide-in.slide-out {
+    transform: translateY(-100%);
+}
+
+#rightPanel:after {
+    content: "";
+    width: 40px;
+    height: 40px;
+    background-color: #374151;
+    position: absolute;
+    left: -5px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    transform: rotate(45deg);
+    border-radius: 3px;
 }

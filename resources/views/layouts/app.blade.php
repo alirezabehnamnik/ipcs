@@ -19,8 +19,8 @@
 </head>
 <body class="dark bg-gray-900">
     <div id="app">
-
-        <div class="min-h-screen z-20 overflow-hidden" id="header">
+        <img src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:-1;" alt="">
+        <div class="z-20 overflow-hidden" id="header">
             <nav class="absolute w-full md:w-4/5 left-0 right-0 m-auto z-40 top-0 hidden" id="fade">
                 <div class="md:hidden max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2">
                     <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
@@ -38,7 +38,7 @@
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 items-center justify-between p-4">
                     <div class="col-span-2 hidden md:block items-center justify-between w-full md:flex md:w-auto" id="navbar-sticky">
-                        <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+                        <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:border-gray-700">
                             <li>
                                 <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/') ? 'dark:text-red-500' : '' }}">
                                     <svg class="w-5 h-5 ml-2 {{ Request::is('/') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
@@ -85,7 +85,7 @@
                                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
                                 <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
                             </span>
-                            <svg class="w-5 h-5 text-gray-800 dark:text-white order-1 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 18">
+                            <svg class="shaking-element w-5 h-5 text-gray-800 dark:text-white order-1 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 18">
                                 <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16.344 12.168-1.4-1.4a1.98 1.98 0 0 0-2.8 0l-.7.7a1.98 1.98 0 0 1-2.8 0l-2.1-2.1a1.98 1.98 0 0 1 0-2.8l.7-.7a1.981 1.981 0 0 0 0-2.8l-1.4-1.4a1.828 1.828 0 0 0-2.8 0C-.638 5.323 1.1 9.542 4.78 13.22c3.68 3.678 7.9 5.418 11.564 1.752a1.828 1.828 0 0 0 0-2.804Z"/>
                             </svg>
                             <div class="items-center"> 021-123456 </div>
@@ -94,7 +94,8 @@
                 </div>
             </nav>
 
-            <div id="controls-carousel" class="relative w-full pt-24" data-carousel="static">
+
+            {{-- <div id="controls-carousel" class="relative w-full pt-24" data-carousel="static">
                 <!-- Carousel wrapper -->
                 <div class="relative h-dvh-90 overflow-hidden">
                     <!-- Item 1 -->
@@ -203,7 +204,7 @@
                         <span class="sr-only">Next</span>
                     </span>
                 </button>
-            </div>
+            </div> --}}
         </div>
 
         <main class="py-14 pt-0">

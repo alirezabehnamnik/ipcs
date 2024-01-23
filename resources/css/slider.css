@@ -1,0 +1,72 @@
+.card-carousel {
+  position: relative;
+  margin: 0 auto 0 auto;
+  padding: 0;
+  max-width: 220px;
+  max-width: 100%;
+  height: 70vh;
+  perspective: 2000px;
+  perspective-origin: top;
+}
+.card-carousel .button-spin {
+  position: absolute;
+  top: 50%;
+  border: 0 none;
+  background-color: transparent;
+  cursor: pointer;
+  font-family: "Open Sans";
+  font-weight: 800;
+  padding: 10px 16px;
+  text-shadow: 1px 1px 4px rgba(0, 54, 90, 0.5);
+}
+.card-carousel .button-spin.counterclockwise {
+  left: 0;
+}
+.card-carousel .button-spin.clockwise {
+  right: 0;
+}
+.card-carousel .inner-carousel {
+  position: relative;
+  width: 225px;
+  margin: 0 auto;
+  top: 80px;
+  transform-style: preserve-3d;
+}
+.card-carousel .inner-carousel > div {
+  position: absolute;
+  margin: 0 auto;
+  padding: 20px;
+  /* width: 256px; */
+  /* height: 300px; */
+  opacity: 1;
+  background-color: transparent;
+  color: #000;
+  border-radius: 10px;
+  transition: all 0.5s ease-out;
+  z-index: 1;
+  /* box-shadow: 0px 10px 10px 10px rgba(0, 54, 90, 0.15); */
+}
+.card-carousel .inner-carousel > div:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0.3;
+  background-color: transparent;
+  z-index: 1;
+}
+.card-carousel .inner-carousel > div.counterclockwise:after, .card-carousel .inner-carousel > div.clockwise:after {
+  opacity: 0.4;
+  cursor: pointer;
+}
+.card-carousel .inner-carousel > div.front:after {
+  content: none;
+}
+.card-carousel .inner-carousel > div.front {
+  background-color: transparent;
+  /* background-image: radial-gradient(circle 200px at center right, #ba2a2a, #951c1c); */
+  color: #fff;
+}

@@ -2,8 +2,71 @@
 
 @section('content')
 
+<div class="container mx-auto mt-28 mb-44">
+    <div class="grid grid-flow-row-dense grid-cols-4">
+        <div class="text-white p-4 bg-gray-700 rounded-r-lg relative" id="rightPanel">
+            <div class="relative py-32 px-8 text-center">
+                <div class="text-2xl text-bold bg-gray-800 text-center p-2 rounded-full" id="title"></div>
+                <div class="mt-14" id="details"></div>
+                <a href="" target="_blank" id="link" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mt-14 px-5 py-2.5 text-sm font-medium text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
+                    <svg class="w-4 h-4 ml-2 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
+                    </svg>
+                    مشاهده
+                </a>
+            </div>
+        </div>
+        <div class="col-span-3 bg-gray-800 rounded-l-lg">
+            <div class="card-carousel" id="debug_id_2">
+                <button class="button-spin clockwise">
+                    <svg class="w-6 h-6 text-gray-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 13 5.7-5.326a.909.909 0 0 0 0-1.348L1 1" />
+                    </svg>
+                </button>
+                <div class="inner-carousel">
+                    <div>
+                        <h4 style="display:none; text-align: center;">نام کپسول 1</h4>
+                        <div style="text-align: center;">
+                            <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/01-1.png" width="auto" alt="">
+                        </div>
+                        <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                        و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </p>
+                        <a class="hidden" href="https://google.com"></a>
+                    </div>
+                    <div>
+                        <h4 style="display:none; text-align: center;">نام کپسول 2</h4>
+                        <div style="text-align: center;">
+                            <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/003.png" width="auto" alt="">
+                        </div>
+                        <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                        و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 2</p>
+                        <a class="hidden" href="https://google2.com"></a>
+                    </div>
+                    <div>
+                        <h4 style="display:none; text-align: center;">نام کپسول 3</h4>
+                        <div style="text-align: center;">
+                            <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/004.png" width="auto" alt="">
+                        </div>
+                        <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                        و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 3</p>
+                        <a class="hidden" href="https://google3.com"></a>
+                    </div>
+                </div>
+                <button class="button-spin counterclockwise">
+                    <svg class="w-6 h-6 text-gray-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                        fill="none" viewBox="0 0 8 14">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
 
-
+<div class="bg-gray-500 my-24 h-64 spacer-imaage">
+asd
+</div>
 
 <div class="container mx-auto p-2 my-48">
     <div class="inline-flex items-center justify-center text-3xl text-white mb-4">
