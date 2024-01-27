@@ -77,7 +77,7 @@ body {
     content: "";
     width: 40px;
     height: 40px;
-    background-color: #374151;
+    background-color: #404040;
     position: absolute;
     left: -5px;
     top: 0;
@@ -85,4 +85,33 @@ body {
     margin: auto;
     transform: rotate(45deg);
     border-radius: 3px;
+}
+
+.secondNav {
+    transition: all 0.4s ease-in-out;
+    top: -100px;
+    opacity: 0;
+}
+.show-side {
+    top: 10px !important;
+    opacity: 1;
+}
+
+
+@media (max-width: 767px) {
+    #rightPanel:after {
+        display: none;
+    }
+    .card-carousel {
+        overflow: hidden;
+    }
+    .inner-carousel > div:not(.front) {
+        opacity: 0 !important;
+    }
+    .card-carousel {
+        height: 90vh;
+    }
+    .show-side {
+        top: 0px !important;
+    }
 }

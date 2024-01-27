@@ -2,75 +2,137 @@
 
 @section('content')
 
-<div class="container mx-auto mt-28 mb-44">
-    <div class="grid grid-flow-row-dense grid-cols-4">
-        <div class="text-white p-4 bg-gray-700 rounded-r-lg relative" id="rightPanel">
-            <div class="relative py-32 px-8 text-center">
-                <div class="text-2xl text-bold bg-gray-800 text-center p-2 rounded-full" id="title"></div>
-                <div class="mt-14" id="details"></div>
-                <a href="" target="_blank" id="link" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mt-14 px-5 py-2.5 text-sm font-medium text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
-                    <svg class="w-4 h-4 ml-2 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+<div class="container mx-auto mt-28 mb-44 md:shadow-lg">
+    <div class="hidden md:block">
+        <div class="grid grid-flow-row-dense grid-cols-1 md:grid-cols-4">
+            <div class="text-white p-4 bg-neutral-700 rounded-r-lg relative" id="rightPanel">
+                <div class="relative py-32 px-8 text-center">
+                    <div class="text-2xl text-bold bg-neutral-800 text-center p-2 rounded-full shadow-lg" id="title"></div>
+                    <div class="mt-14" id="details"></div>
+                    <a href="" target="_blank" id="link" class="shadow-md transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mt-14 px-5 py-2.5 text-sm font-medium text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
+                        <svg class="w-4 h-4 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
+                        </svg>
+                        مشاهده
+                    </a>
+                </div>
+            </div>
+            <div class="col-span-3 bg-neutral-800 rounded-l-lg">
+                <div class="card-carousel" id="debug_id_2">
+                    <button class="button-spin clockwise z-20">
+                        <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 13 5.7-5.326a.909.909 0 0 0 0-1.348L1 1" />
+                        </svg>
+                    </button>
+                    <div class="inner-carousel">
+                        <div>
+                            <h4 style="display:none; text-align: center;">نام کپسول 1</h4>
+                            <div>
+                                <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/01-1.png" class="w-6/12 md:w-full m-auto" alt="">
+                            </div>
+                            <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                            و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </p>
+                            <a class="hidden" href="https://google.com"></a>
+                        </div>
+                        <div>
+                            <h4 style="display:none; text-align: center;">نام کپسول 2</h4>
+                            <div>
+                                <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/003.png" class="w-6/12 md:w-full m-auto" alt="">
+                            </div>
+                            <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                            و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 2</p>
+                            <a class="hidden" href="https://google2.com"></a>
+                        </div>
+                        <div>
+                            <h4 style="display:none; text-align: center;">نام کپسول 3</h4>
+                            <div>
+                                <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/004.png" class="w-6/12 md:w-full m-auto" alt="">
+                            </div>
+                            <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                            و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 3</p>
+                            <a class="hidden" href="https://google3.com"></a>
+                        </div>
+                    </div>
+                    <button class="button-spin counterclockwise z-20">
+                        <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            fill="none" viewBox="0 0 8 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-carousel block md:hidden" id="debug_id_3">
+        <button class="button-spin clockwise z-20">
+            <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 13 5.7-5.326a.909.909 0 0 0 0-1.348L1 1" />
+            </svg>
+        </button>
+        <div class="inner-carousel p-2">
+            <div class="text-center">
+                <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> نام کپسول 1 </h4>
+                <div>
+                    <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/01-1.png" class="w-6/12 md:w-full m-auto" alt="">
+                </div>
+                <p style="font-size: 0.6rem"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </p>
+                <a style="font-size: 0.6rem;" href="#1" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
+                    <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
+                    </svg>
+                    مشاهده
+                </a>
+            </div>
+            <div class="text-center">
+                <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> نام کپسول 2 </h4>
+                <div>
+                    <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/003.png" class="w-6/12 md:w-full m-auto" alt="">
+                </div>
+                <p style="font-size: 0.6rem"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 2</p>
+                <a style="font-size: 0.6rem;" href="#1" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
+                    <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
+                    </svg>
+                    مشاهده
+                </a>
+            </div>
+            <div class="text-center">
+                <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> نام کپسول 3 </h4>
+                <div>
+                    <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/004.png" class="w-6/12 md:w-full m-auto" alt="">
+                </div>
+                <p style="font-size: 0.6rem"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
+                و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 3</p>
+                <a style="font-size: 0.6rem;" href="#3" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
+                    <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
                         <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
                     </svg>
                     مشاهده
                 </a>
             </div>
         </div>
-        <div class="col-span-3 bg-gray-800 rounded-l-lg">
-            <div class="card-carousel" id="debug_id_2">
-                <button class="button-spin clockwise">
-                    <svg class="w-6 h-6 text-gray-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
-                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 13 5.7-5.326a.909.909 0 0 0 0-1.348L1 1" />
-                    </svg>
-                </button>
-                <div class="inner-carousel">
-                    <div>
-                        <h4 style="display:none; text-align: center;">نام کپسول 1</h4>
-                        <div style="text-align: center;">
-                            <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/01-1.png" width="auto" alt="">
-                        </div>
-                        <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                        و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </p>
-                        <a class="hidden" href="https://google.com"></a>
-                    </div>
-                    <div>
-                        <h4 style="display:none; text-align: center;">نام کپسول 2</h4>
-                        <div style="text-align: center;">
-                            <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/003.png" width="auto" alt="">
-                        </div>
-                        <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                        و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 2</p>
-                        <a class="hidden" href="https://google2.com"></a>
-                    </div>
-                    <div>
-                        <h4 style="display:none; text-align: center;">نام کپسول 3</h4>
-                        <div style="text-align: center;">
-                            <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/004.png" width="auto" alt="">
-                        </div>
-                        <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                        و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 3</p>
-                        <a class="hidden" href="https://google3.com"></a>
-                    </div>
-                </div>
-                <button class="button-spin counterclockwise">
-                    <svg class="w-6 h-6 text-gray-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-                        fill="none" viewBox="0 0 8 14">
-                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
-                    </svg>
-                </button>
-            </div>
-        </div>
+        <button class="button-spin counterclockwise z-20">
+            <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                fill="none" viewBox="0 0 8 14">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
+            </svg>
+        </button>
     </div>
+
 </div>
 
-<div class="bg-gray-500 my-24 h-64 spacer-imaage">
+<div class="main bg-neutral-800 my-24 h-96 spacer-imaage">
 asd
 </div>
 
 <div class="container mx-auto p-2 my-48">
     <div class="inline-flex items-center justify-center text-3xl text-white mb-4">
-        <svg class="w-6 h-6 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
+        <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m11.479 1.712 2.367 4.8a.532.532 0 0 0 .4.292l5.294.769a.534.534 0 0 1 .3.91l-3.83 3.735a.534.534 0 0 0-.154.473l.9 5.272a.535.535 0 0 1-.775.563l-4.734-2.49a.536.536 0 0 0-.5 0l-4.73 2.487a.534.534 0 0 1-.775-.563l.9-5.272a.534.534 0 0 0-.154-.473L2.158 8.48a.534.534 0 0 1 .3-.911l5.294-.77a.532.532 0 0 0 .4-.292l2.367-4.8a.534.534 0 0 1 .96.004Z"/>
         </svg>
         پرفروش ترین محصولات
@@ -79,13 +141,13 @@ asd
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 place-items-center">
 
 
-        <div class="w-full max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+        <div class="w-full max-w-sm bg-white border border-neutral-200 rounded-lg shadow dark:bg-neutral-800 dark:border-neutral-700">
             <a href="#">
                 <img class="p-8 rounded-t-lg" src="{{Vite::asset('resources/images/p1.png')}}" alt="product image" />
             </a>
             <div class="px-5 pb-5">
                 <a href="#">
-                    <h5 class="text-xl font-semibold tracking-tight text-gray-900 dark:text-white text-center mb-4"> کپسول شماره 1 </h5>
+                    <h5 class="text-xl font-semibold tracking-tight text-neutral-900 dark:text-white text-center mb-4"> کپسول شماره 1 </h5>
                 </a>
                 <div class="flex items-center justify-center">
                     <button type="button" class="text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">
@@ -98,13 +160,13 @@ asd
             </div>
         </div>
 
-        <div class="w-full max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+        <div class="w-full max-w-sm bg-white border border-neutral-200 rounded-lg shadow dark:bg-neutral-800 dark:border-neutral-700">
             <a href="#">
                 <img class="p-8 rounded-t-lg" src="{{Vite::asset('resources/images/p2.png')}}" alt="product image" />
             </a>
             <div class="px-5 pb-5">
                 <a href="#">
-                    <h5 class="text-xl font-semibold tracking-tight text-gray-900 dark:text-white text-center mb-4"> کپسول شماره 2 </h5>
+                    <h5 class="text-xl font-semibold tracking-tight text-neutral-900 dark:text-white text-center mb-4"> کپسول شماره 2 </h5>
                 </a>
                 <div class="flex items-center justify-center">
                     <button type="button" class="text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">
@@ -117,13 +179,13 @@ asd
             </div>
         </div>
 
-        <div class="w-full max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+        <div class="w-full max-w-sm bg-white border border-neutral-200 rounded-lg shadow dark:bg-neutral-800 dark:border-neutral-700">
             <a href="#">
                 <img class="p-8 rounded-t-lg" src="{{Vite::asset('resources/images/p3.png')}}" alt="product image" />
             </a>
             <div class="px-5 pb-5">
                 <a href="#">
-                    <h5 class="text-xl font-semibold tracking-tight text-gray-900 dark:text-white text-center mb-4"> کپسول شماره 3 </h5>
+                    <h5 class="text-xl font-semibold tracking-tight text-neutral-900 dark:text-white text-center mb-4"> کپسول شماره 3 </h5>
                 </a>
                 <div class="flex items-center justify-center">
                     <button type="button" class="text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">
@@ -136,13 +198,13 @@ asd
             </div>
         </div>
 
-        <div class="w-full max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+        <div class="w-full max-w-sm bg-white border border-neutral-200 rounded-lg shadow dark:bg-neutral-800 dark:border-neutral-700">
             <a href="#">
                 <img class="p-8 rounded-t-lg" src="{{Vite::asset('resources/images/p4.png')}}" alt="product image" />
             </a>
             <div class="px-5 pb-5">
                 <a href="#">
-                    <h5 class="text-xl font-semibold tracking-tight text-gray-900 dark:text-white text-center mb-4"> کپسول شماره 4 </h5>
+                    <h5 class="text-xl font-semibold tracking-tight text-neutral-900 dark:text-white text-center mb-4"> کپسول شماره 4 </h5>
                 </a>
                 <div class="flex items-center justify-center">
                     <button type="button" class="text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center me-2 dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">
@@ -162,38 +224,38 @@ asd
 
 <div class="container mx-auto p-2 my-48">
     <div class="inline-flex items-center justify-center text-3xl text-white mb-4">
-        <svg class="w-6 h-6 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 21">
+        <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 21">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6.072 10.072 2 2 6-4m3.586 4.314.9-.9a2 2 0 0 0 0-2.828l-.9-.9a2 2 0 0 1-.586-1.414V5.072a2 2 0 0 0-2-2H13.8a2 2 0 0 1-1.414-.586l-.9-.9a2 2 0 0 0-2.828 0l-.9.9a2 2 0 0 1-1.414.586H5.072a2 2 0 0 0-2 2v1.272a2 2 0 0 1-.586 1.414l-.9.9a2 2 0 0 0 0 2.828l.9.9a2 2 0 0 1 .586 1.414v1.272a2 2 0 0 0 2 2h1.272a2 2 0 0 1 1.414.586l.9.9a2 2 0 0 0 2.828 0l.9-.9a2 2 0 0 1 1.414-.586h1.272a2 2 0 0 0 2-2V13.8a2 2 0 0 1 .586-1.414Z"/>
         </svg>
         گواهینامه ها و استاندارد ها
     </div>
 
     <div class="grid grid-cols-2 md:grid-cols-7 gap-4 place-items-center">
-        <div class="text-center bg-white text-gray-800 rounded-lg font-semibold p-2 hover:bg-gray-300">
+        <div class="text-center bg-white text-neutral-800 rounded-lg font-semibold p-2 hover:bg-neutral-300">
             <img class="h-auto max-w-full rounded-lg" src="{{Vite::asset('resources/images/9001.png')}}" alt="">
             <span> ISO 9001 </span>
         </div>
-        <div class="text-center bg-white text-gray-800 rounded-lg font-semibold p-2 hover:bg-gray-300">
+        <div class="text-center bg-white text-neutral-800 rounded-lg font-semibold p-2 hover:bg-neutral-300">
             <img class="h-auto max-w-full rounded-lg" src="{{Vite::asset('resources/images/13485.png')}}" alt="">
             <span> ISO 13485 </span>
         </div>
-        <div class="text-center bg-white text-gray-800 rounded-lg font-semibold p-2 hover:bg-gray-300">
+        <div class="text-center bg-white text-neutral-800 rounded-lg font-semibold p-2 hover:bg-neutral-300">
             <img class="h-auto max-w-full rounded-lg" src="{{Vite::asset('resources/images/10002.png')}}" alt="">
             <span> ISO 10002 </span>
         </div>
-        <div class="text-center bg-white text-gray-800 rounded-lg font-semibold p-2 hover:bg-gray-300">
+        <div class="text-center bg-white text-neutral-800 rounded-lg font-semibold p-2 hover:bg-neutral-300">
             <img class="h-auto max-w-full rounded-lg" src="{{Vite::asset('resources/images/10004.png')}}" alt="">
             <span> ISO 10004 </span>
         </div>
 
-        <hr class="md:block hidden w-1 h-48 mx-auto mx-4 bg-gray-100 border-0 rounded md:mx-10 dark:bg-gray-700">
-        <hr class="md:hidden block col-span-2 w-48 h-1 mx-auto my-4 bg-gray-100 border-0 rounded md:my-10 dark:bg-gray-700">
+        <hr class="md:block hidden w-1 h-48 mx-auto mx-4 bg-neutral-100 border-0 rounded md:mx-10 dark:bg-neutral-700">
+        <hr class="md:hidden block col-span-2 w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
 
-        <div class="text-center bg-white text-gray-800 rounded-lg font-semibold p-2 hover:bg-gray-300">
+        <div class="text-center bg-white text-neutral-800 rounded-lg font-semibold p-2 hover:bg-neutral-300">
             <img class="h-auto max-w-full rounded-lg" src="{{Vite::asset('resources/images/firelogo.png')}}" alt="">
             <span> سازمان آتش نشانی </span>
         </div>
-        <div class="text-center bg-white text-gray-800 rounded-lg font-semibold p-2 hover:bg-gray-300">
+        <div class="text-center bg-white text-neutral-800 rounded-lg font-semibold p-2 hover:bg-neutral-300">
             <img class="h-auto max-w-full rounded-lg" src="{{Vite::asset('resources/images/standard.png')}}" alt="">
             <span> سازمان استاندارد  </span>
         </div>
@@ -207,7 +269,7 @@ asd
 
 <div class="container mx-auto p-2 mt-48">
     <div class="inline-flex items-center justify-center text-3xl text-white mb-8">
-        <svg class="w-6 h-6 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
+        <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13v-3a9 9 0 1 0-18 0v3m2-3h3v7H3a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm11 0h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3v-7Z"/>
         </svg>
         راه های ارتباطی
@@ -216,7 +278,7 @@ asd
     <div class="grid grid-cols-1 md:grid-cols-12 gap-2 text-white">
         <div class="col-span-4">
             <div class="inline-flex mb-4">
-                <svg class="w-6 h-6 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 21">
+                <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 21">
                     <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                     <path d="M8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
                     <path d="M13.8 12.938h-.01a7 7 0 1 0-11.465.144h-.016l.141.17c.1.128.2.252.3.372L8 20l5.13-6.248c.193-.209.373-.429.54-.66l.13-.154Z"/>
@@ -227,7 +289,7 @@ asd
             </div>
             <br>
             <div class="inline-flex mb-4">
-                <svg class="w-4 h-4 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
+                <svg class="w-4 h-4 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
                     <path d="M18 13.446a3.02 3.02 0 0 0-.946-1.985l-1.4-1.4a3.054 3.054 0 0 0-4.218 0l-.7.7a.983.983 0 0 1-1.39 0l-2.1-2.1a.983.983 0 0 1 0-1.389l.7-.7a2.98 2.98 0 0 0 0-4.217l-1.4-1.4a2.824 2.824 0 0 0-4.218 0c-3.619 3.619-3 8.229 1.752 12.979C6.785 16.639 9.45 18 11.912 18a7.175 7.175 0 0 0 5.139-2.325A2.9 2.9 0 0 0 18 13.446Z"/>
                 </svg>
                 دفتر مرکزی:
@@ -235,7 +297,7 @@ asd
             </div>
             <br>
             <div class="inline-flex mb-4">
-                <svg class="w-4 h-4 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
+                <svg class="w-4 h-4 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
                     <path d="M18 13.446a3.02 3.02 0 0 0-.946-1.985l-1.4-1.4a3.054 3.054 0 0 0-4.218 0l-.7.7a.983.983 0 0 1-1.39 0l-2.1-2.1a.983.983 0 0 1 0-1.389l.7-.7a2.98 2.98 0 0 0 0-4.217l-1.4-1.4a2.824 2.824 0 0 0-4.218 0c-3.619 3.619-3 8.229 1.752 12.979C6.785 16.639 9.45 18 11.912 18a7.175 7.175 0 0 0 5.139-2.325A2.9 2.9 0 0 0 18 13.446Z"/>
                 </svg>
                 مدیر داخلی:
@@ -243,20 +305,20 @@ asd
             </div>
             <br>
             <div class="inline-flex mb-4">
-                <svg class="w-4 h-4 text-gray-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
+                <svg class="w-4 h-4 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
                     <path d="M18 13.446a3.02 3.02 0 0 0-.946-1.985l-1.4-1.4a3.054 3.054 0 0 0-4.218 0l-.7.7a.983.983 0 0 1-1.39 0l-2.1-2.1a.983.983 0 0 1 0-1.389l.7-.7a2.98 2.98 0 0 0 0-4.217l-1.4-1.4a2.824 2.824 0 0 0-4.218 0c-3.619 3.619-3 8.229 1.752 12.979C6.785 16.639 9.45 18 11.912 18a7.175 7.175 0 0 0 5.139-2.325A2.9 2.9 0 0 0 18 13.446Z"/>
                 </svg>
                 مدیر فروش و بازرگانی:
                 <span class="mr-2 ltr"> 09356446125 </span>
             </div>
-            <hr class="w-48 h-1 mx-auto my-4 bg-gray-100 border-0 rounded md:my-10 dark:bg-gray-700">
+            <hr class="w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
             شبکه های اجتماعی ما
 
             <br>
             <br>
 
             <a href="#telegram" target="_blank" class="inline-flex mb-4">
-                <svg class="rotate-45 w-4 h-4 ml-2 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 20">
+                <svg class="rotate-45 w-4 h-4 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 20">
                     <path d="m17.914 18.594-8-18a1 1 0 0 0-1.828 0l-8 18a1 1 0 0 0 1.157 1.376L8 18.281V9a1 1 0 0 1 2 0v9.281l6.758 1.689a1 1 0 0 0 1.156-1.376Z"/>
                 </svg>
                 @Ashkaratash
@@ -272,7 +334,7 @@ asd
                 @Ashkaratash
             </a>
         </div>
-        <hr class="md:block hidden w-1 h-5/6 mx-auto my-2 bg-gray-100 border-0 rounded md:my-5 dark:bg-gray-700">
+        <hr class="md:block hidden w-1 h-5/6 mx-auto my-2 bg-neutral-100 border-0 rounded md:my-5 dark:bg-neutral-700">
         <a class="col-span-7" href="https://www.google.com/maps/place/%D8%B4%D8%B1%DA%A9%D8%AA+%D8%A2%D8%B4%DA%A9%D8%A7%D8%B1+%DA%A9%D9%86%D9%86%D8%AF%D9%87+%D8%A2%D8%AA%D8%B4+%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86+%D9%86%D8%B5%D8%A8+%D9%88+%D8%AA%D8%A7%D9%85%DB%8C%D9%86+%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA+%D8%A7%D8%B9%D9%84%D8%A7%D9%85+%D9%88+%D8%A7%D8%B7%D9%81%D8%A7%D8%A1+%D8%AD%D8%B1%DB%8C%D9%82%E2%80%AD/@35.7152459,51.4958816,16z/data=!4m14!1m7!3m6!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!2z2LTYsdqp2Kog2KLYtNqp2KfYsSDaqdmG2YbYr9mHINii2KrYtCDYp9uM2LHYp9mG24zYp9mGINmG2LXYqCDZiCDYqtin2YXbjNmGINiq2KzZh9uM2LLYp9iqINin2LnZhNin2YUg2Ygg2KfYt9mB2KfYoSDYrdix24zZgg!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw!3m5!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw?entry=ttu" target="_blank">
             <img src="{{Vite::asset('resources/images/map.jpg')}}" class="w-full rounded-lg" alt="">
         </a>
