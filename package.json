@@ -19,6 +19,7 @@
         "vite": "^5.0.0"
     },
     "dependencies": {
-        "bootstrap-rtl": "^3.3.4"
+        "bootstrap-rtl": "^3.3.4",
+        "owl.carousel": "^2.3.4"
     }
 }

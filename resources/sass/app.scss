@@ -8,6 +8,8 @@
 @tailwind utilities;
 
 @import '../css/slider.css';
+@import 'owl.carousel/dist/assets/owl.carousel.css';
+@import 'owl.carousel/dist/assets/owl.theme.default.css';
 
 @font-face {
     font-family: 'ISans';
@@ -95,6 +97,24 @@ body {
 .show-side {
     top: 10px !important;
     opacity: 1;
+}
+
+.spacer {
+    background-color: #000;
+    opacity: 0.8;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+.spacer-image {
+    background: url(../images/spacer.jpeg) no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.crproduct {
+        transition: all 0.3s ease-in-out;
 }
 
 

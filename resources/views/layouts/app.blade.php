@@ -95,7 +95,7 @@
             </nav>
         </div>
 
-        <nav class="secondNav bg-neutral-800 shadow-md fixed z-19 w-full md:rounded-full md:w-4/5 left-0 right-0 m-auto top-0">
+        <nav class="secondNav bg-neutral-800 shadow-md fixed z-20 w-full md:rounded-full md:w-4/5 left-0 right-0 m-auto top-0">
             <div class="md:hidden max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2">
                 <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
                     <img src="{{Vite::asset('resources/images/logo.png')}}" width="148px" alt="{{env('APP_NAME')}}">
@@ -199,5 +199,7 @@
         </footer>
 
     </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </body>
 </html>
