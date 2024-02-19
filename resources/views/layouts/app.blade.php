@@ -175,7 +175,7 @@
 
 
 
-        <footer class="bg-white dark:bg-neutral-900 mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        {{-- <footer class="bg-white dark:bg-neutral-900 mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
 
             <hr class="my-6 border-neutral-200 sm:mx-auto dark:border-neutral-700 lg:my-8" />
             <div class="sm:flex sm:items-center sm:justify-between">
@@ -196,9 +196,113 @@
                 </div>
             </div>
             </div>
-        </footer>
+        </footer> --}}
+
+        <div class="footer bg-neutral-800">
+            <div class="container-fluid">
+                <div class="grid grid-cols-6 gap-4">
+                    <div class="col-span-2">
+                        <div class="footer-title">
+                        <span> دسترسی سریع </span>
+                        </div>
+                        <ul class="footer-list">
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 1 </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 2 </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 3 </span>
+                            </a>
+                        </li>
+                        </ul>
+                    </div>
+                    <div class="col-span-2">
+                        <div class="footer-title">
+                        <span> لینک های مفید </span>
+                        </div>
+                        <ul class="footer-list">
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 1 </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 2 </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 3 </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="inline-flex">
+                                <svg class="w-4 h-4 my-auto mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.2 9.8a3.4 3.4 0 0 0-4.8 0L5 13.2A3.4 3.4 0 0 0 9.8 18l.3-.3m-.3-4.5a3.4 3.4 0 0 0 4.8 0L18 9.8A3.4 3.4 0 0 0 13.2 5l-1 1"/>
+                                </svg>
+                                <span> لینک 4 </span>
+                            </a>
+                        </li>
+                        </ul>
+                    </div>
+                    <div class="col-end-7">
+                        <div class="logo-slider owl-carousel owl-theme text-center">
+                            <div class="item w-48 bg-neutral-100 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/standard.png')}}" alt="p1"> </div>
+                            <div class="item w-48 bg-neutral-100 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/firelogo.png')}}" alt="p1"> </div>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="flex inline-flex w-full bg-neutral-900 rounded-full p-2.5 justify-center">
+                            طراحی با
+                            <svg class="w-5 h-5 text-red-600 mx-2 animate-pulse" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="m12.7 20.7 6.2-7.1c2.7-3 2.6-6.5.8-8.7A5 5 0 0 0 16 3c-1.3 0-2.7.4-4 1.4A6.3 6.3 0 0 0 8 3a5 5 0 0 0-3.7 1.9c-1.8 2.2-2 5.8.8 8.7l6.2 7a1 1 0 0 0 1.4 0Z"/>
+                            </svg>
+                            توسط تیم
+                             <span class="text-red-600 mx-1"> آشکار کننده آتش </span>
+                            . تمامی حقوق محفوظ است.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
 
     </div>
+
+    <a href="#top" class="backToTop bg-neutral-600 rounded-full p-4">
+        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/>
+        </svg>
+    </a>
 
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 </body>

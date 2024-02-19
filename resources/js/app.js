@@ -13,11 +13,11 @@ import './slider';
 import 'owl.carousel';
 
 $(document).ready(function () {
-    $('.owl-carousel').owlCarousel({
+    $('.items-slider').owlCarousel({
         rtl: true,
         loop: true,
         margin: 10,
-        autoplay: false,
+        autoplay: true,
         autoplayTimeout: 3000,
         autoplayHoverPause: true,
         responsive: {
@@ -32,14 +32,27 @@ $(document).ready(function () {
             }
         }
     });
+
+    $('.logo-slider').owlCarousel({
+        rtl: true,
+        loop: true,
+        margin: 10,
+        autoplay: true,
+        autoplayTimeout: 3000,
+        autoplayHoverPause: true,
+        items: 1,
+    });
+
     $('#fade').fadeIn(1500);
 
       $(window).on('scroll', function(){
         if($(window).scrollTop() >= $('.main').offset().top) {
             $('.secondNav').addClass('show-side');
+            $('.backToTop').addClass('backToTop-show');
         }
         else {
             $('.secondNav').removeClass('show-side');
+            $('.backToTop').removeClass('backToTop-show');
         }
     });
 });
