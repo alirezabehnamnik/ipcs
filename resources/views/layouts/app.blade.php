@@ -273,8 +273,12 @@
                     </div>
                     <div class="col-end-7">
                         <div class="logo-slider owl-carousel owl-theme text-center">
-                            <div class="item w-48 bg-neutral-100 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/standard.png')}}" alt="p1"> </div>
-                            <div class="item w-48 bg-neutral-100 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/firelogo.png')}}" alt="p1"> </div>
+                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/standard.png')}}" alt="p1"> </div>
+                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/firelogo.png')}}" alt="p1"> </div>
+                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/9001.png')}}" alt="p1"> </div>
+                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/10002.png')}}" alt="p1"> </div>
+                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/10004.png')}}" alt="p1"> </div>
+                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/13485.png')}}" alt="p1"> </div>
                         </div>
                     </div>
                 </div>

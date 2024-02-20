@@ -126,20 +126,22 @@
 
 </div>
 
-<div class="main relative my-24 h-96 spacer-image text-center">
+<div class="main relative my-24 h-screen spacer-image">
 <div class="spacer absolute"></div>
-<div class="relative w-4/6 mx-auto z-10 py-20">
-    <div class="text-2xl mb-10"> آشکارکننده آتش </div>
-    <p>
-        توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش.
-        <br>
-        توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش.توضیحات درباره ما آشکارکننده آتش.توضیحات درباره ما آشکارکننده آتش.
-    </p>
+<div class="relative content-center z-10 py-48">
+    <div class="p-10 bg-neutral-600/50 rounded-3xl shadow-lg absolute mx-24 w-3/6">
+        <div class="text-2xl mb-10 title-design"> آشکارکننده آتش </div>
+        <p class="text-center">
+            توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش.
+            <br>
+            توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش.توضیحات درباره ما آشکارکننده آتش.توضیحات درباره ما آشکارکننده آتش.
+        </p>
+    </div>
 </div>
 </div>
 
 <div class="container mx-auto p-2 my-48">
-    <div class="inline-flex items-center justify-center text-3xl text-white mb-4">
+    <div class="inline-flex items-center justify-center text-3xl text-white mb-4 title-design">
         <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m11.479 1.712 2.367 4.8a.532.532 0 0 0 .4.292l5.294.769a.534.534 0 0 1 .3.91l-3.83 3.735a.534.534 0 0 0-.154.473l.9 5.272a.535.535 0 0 1-.775.563l-4.734-2.49a.536.536 0 0 0-.5 0l-4.73 2.487a.534.534 0 0 1-.775-.563l.9-5.272a.534.534 0 0 0-.154-.473L2.158 8.48a.534.534 0 0 1 .3-.911l5.294-.77a.532.532 0 0 0 .4-.292l2.367-4.8a.534.534 0 0 1 .96.004Z"/>
         </svg>
@@ -319,7 +321,7 @@
 
 <div class="container-fluid mx-auto p-14 mt-48 bg-neutral-700/60">
     <div class="container mx-auto">
-        <div class="inline-flex items-center justify-center text-3xl text-white mb-8">
+        <div class="inline-flex items-center justify-center text-3xl text-white mb-8 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
                 <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13v-3a9 9 0 1 0-18 0v3m2-3h3v7H3a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm11 0h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3v-7Z"/>
             </svg>
@@ -327,68 +329,138 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-12 gap-2 text-white">
-            <div class="col-span-4">
-                <div class="inline-flex mb-4">
-                    <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 21">
-                        <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                        <path d="M8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
-                        <path d="M13.8 12.938h-.01a7 7 0 1 0-11.465.144h-.016l.141.17c.1.128.2.252.3.372L8 20l5.13-6.248c.193-.209.373-.429.54-.66l.13-.154Z"/>
-                        </g>
-                    </svg>
-                    آدرس:
-                    تهران -خیابان دماوند - ایستگاه بی آرتی ابوریحان - نبش کوچه تیموری - پلاک 406 - واحد 7
-                </div>
-                <br>
-                <div class="inline-flex mb-4">
-                    <svg class="w-4 h-4 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
-                        <path d="M18 13.446a3.02 3.02 0 0 0-.946-1.985l-1.4-1.4a3.054 3.054 0 0 0-4.218 0l-.7.7a.983.983 0 0 1-1.39 0l-2.1-2.1a.983.983 0 0 1 0-1.389l.7-.7a2.98 2.98 0 0 0 0-4.217l-1.4-1.4a2.824 2.824 0 0 0-4.218 0c-3.619 3.619-3 8.229 1.752 12.979C6.785 16.639 9.45 18 11.912 18a7.175 7.175 0 0 0 5.139-2.325A2.9 2.9 0 0 0 18 13.446Z"/>
-                    </svg>
-                    دفتر مرکزی:
-                    <span class="mr-2 ltr"> 021-77400417 </span>
-                </div>
-                <br>
-                <div class="inline-flex mb-4">
-                    <svg class="w-4 h-4 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
-                        <path d="M18 13.446a3.02 3.02 0 0 0-.946-1.985l-1.4-1.4a3.054 3.054 0 0 0-4.218 0l-.7.7a.983.983 0 0 1-1.39 0l-2.1-2.1a.983.983 0 0 1 0-1.389l.7-.7a2.98 2.98 0 0 0 0-4.217l-1.4-1.4a2.824 2.824 0 0 0-4.218 0c-3.619 3.619-3 8.229 1.752 12.979C6.785 16.639 9.45 18 11.912 18a7.175 7.175 0 0 0 5.139-2.325A2.9 2.9 0 0 0 18 13.446Z"/>
-                    </svg>
-                    مدیر داخلی:
-                    <span class="mr-2 ltr"> 09120242924 </span>
-                </div>
-                <br>
-                <div class="inline-flex mb-4">
-                    <svg class="w-4 h-4 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 19 18">
-                        <path d="M18 13.446a3.02 3.02 0 0 0-.946-1.985l-1.4-1.4a3.054 3.054 0 0 0-4.218 0l-.7.7a.983.983 0 0 1-1.39 0l-2.1-2.1a.983.983 0 0 1 0-1.389l.7-.7a2.98 2.98 0 0 0 0-4.217l-1.4-1.4a2.824 2.824 0 0 0-4.218 0c-3.619 3.619-3 8.229 1.752 12.979C6.785 16.639 9.45 18 11.912 18a7.175 7.175 0 0 0 5.139-2.325A2.9 2.9 0 0 0 18 13.446Z"/>
-                    </svg>
-                    مدیر فروش و بازرگانی:
-                    <span class="mr-2 ltr"> 09356446125 </span>
+            <div class="col-span-5">
+                <div class="inline-flex">
+                    <div>
+                        <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                            <svg class="w-6 h-6 animated-element" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 21">
+                                <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                    <path d="M8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
+                                    <path d="M13.8 12.938h-.01a7 7 0 1 0-11.465.144h-.016l.141.17c.1.128.2.252.3.372L8 20l5.13-6.248c.193-.209.373-.429.54-.66l.13-.154Z" />
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="mr-2 ltr">
+                        <div class="text-lg font-bold">
+                            تهران - خیابان دماوند - ایستگاه بی آرتی ابوریحان - نبش کوچه تیموری - پلاک 406 - واحد 7
+                        </div>
+                    </div>
                 </div>
                 <hr class="w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
-                شبکه های اجتماعی ما
+                <div class="grid grid-cols-3 gap-2 my-8">
+                    <div class="inline-flex">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m18.4 14.8-1.2-1.3a1.7 1.7 0 0 0-2.4 0l-.7.7a1.7 1.7 0 0 1-2.4 0l-1.9-1.9a1.7 1.7 0 0 1 0-2.4l.7-.6a1.7 1.7 0 0 0 0-2.5L9.2 5.6a1.6 1.6 0 0 0-2.4 0c-3.2 3.2-1.7 6.9 1.5 10 3.2 3.3 7 4.8 10.1 1.6a1.6 1.6 0 0 0 0-2.4Z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                دفتر مرکزی
+                            </div>
+                            <div class="text-lg font-bold">
+                                021-77400417
+                            </div>
+                        </div>
+                    </div>
+                    <div class="inline-flex">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                مدیر داخلی
+                            </div>
+                            <div class="text-lg font-bold">
+                                09120242924
+                            </div>
+                        </div>
+                    </div>
+                    <div class="inline-flex">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5m.75-9 3-3 2.148 2.148A12.061 12.061 0 0 1 16.5 7.605" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                مدیر فروش و بازرگانی
+                            </div>
+                            <div class="text-lg font-bold">
+                                09356446125
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
+                <div class="grid grid-cols-3 gap-2 my-8">
+                    <div class="inline-flex">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                {{-- <svg class="rotate-45 w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 20">
+                                    <path d="m17.914 18.594-8-18a1 1 0 0 0-1.828 0l-8 18a1 1 0 0 0 1.157 1.376L8 18.281V9a1 1 0 0 1 2 0v9.281l6.758 1.689a1 1 0 0 0 1.156-1.376Z"/>
+                                </svg> --}}
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 -rotate-45">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+                                </svg>
 
-                <br>
-                <br>
-
-                <a href="#telegram" target="_blank" class="inline-flex mb-4">
-                    <svg class="rotate-45 w-4 h-4 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 20">
-                        <path d="m17.914 18.594-8-18a1 1 0 0 0-1.828 0l-8 18a1 1 0 0 0 1.157 1.376L8 18.281V9a1 1 0 0 1 2 0v9.281l6.758 1.689a1 1 0 0 0 1.156-1.376Z"/>
-                    </svg>
-                    @Ashkaratash
-                </a>
-                <br>
-                <a href="#rubika" target="_blank" class="inline-flex mb-4">
-                    <img src="{{Vite::asset('resources/images/rubika-icon.png')}}" class="w-6" alt="">
-                    @Ashkaratash
-                </a>
-                <br>
-                <a href="#whatsapp" target="_blank" class="inline-flex mb-4">
-                    <img src="{{Vite::asset('resources/images/whatsapp-icon.png')}}" class="w-6" alt="">
-                    @Ashkaratash
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                تلگرام
+                            </div>
+                            <a href="#" class="text-lg font-bold">
+                                Ashkaratash
+                            </a>
+                        </div>
+                    </div>
+                    <div class="inline-flex">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <img src="{{Vite::asset('resources/images/rubika-icon.png')}}" class="w-6" alt="">
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                روبیکا
+                            </div>
+                            <a href="#" class="text-lg font-bold">
+                                Ashkaratash
+                            </a>
+                        </div>
+                    </div>
+                    <div class="inline-flex">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <img src="{{Vite::asset('resources/images/whatsapp-icon.png')}}" class="w-6" alt="">
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                واتس اپ
+                            </div>
+                            <a href="#" class="text-lg font-bold">
+                                Ashkaratash
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-span-7 text-center">
+                <a href="https://www.google.com/maps/place/%D8%B4%D8%B1%DA%A9%D8%AA+%D8%A2%D8%B4%DA%A9%D8%A7%D8%B1+%DA%A9%D9%86%D9%86%D8%AF%D9%87+%D8%A2%D8%AA%D8%B4+%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86+%D9%86%D8%B5%D8%A8+%D9%88+%D8%AA%D8%A7%D9%85%DB%8C%D9%86+%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA+%D8%A7%D8%B9%D9%84%D8%A7%D9%85+%D9%88+%D8%A7%D8%B7%D9%81%D8%A7%D8%A1+%D8%AD%D8%B1%DB%8C%D9%82%E2%80%AD/@35.7152459,51.4958816,16z/data=!4m14!1m7!3m6!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!2z2LTYsdqp2Kog2KLYtNqp2KfYsSDaqdmG2YbYr9mHINii2KrYtCDYp9uM2LHYp9mG24zYp9mGINmG2LXYqCDZiCDYqtin2YXbjNmGINiq2KzZh9uM2LLYp9iqINin2LnZhNin2YUg2Ygg2KfYt9mB2KfYoSDYrdix24zZgg!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw!3m5!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw?entry=ttu" target="_blank">
+                    <img src="{{Vite::asset('resources/images/map.jpg')}}" class="w-full rounded-lg" alt="">
                 </a>
             </div>
-            <hr class="md:block hidden w-1 h-5/6 mx-auto my-2 bg-neutral-100 border-0 rounded md:my-5 dark:bg-neutral-700">
-            <a class="col-span-7" href="https://www.google.com/maps/place/%D8%B4%D8%B1%DA%A9%D8%AA+%D8%A2%D8%B4%DA%A9%D8%A7%D8%B1+%DA%A9%D9%86%D9%86%D8%AF%D9%87+%D8%A2%D8%AA%D8%B4+%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86+%D9%86%D8%B5%D8%A8+%D9%88+%D8%AA%D8%A7%D9%85%DB%8C%D9%86+%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA+%D8%A7%D8%B9%D9%84%D8%A7%D9%85+%D9%88+%D8%A7%D8%B7%D9%81%D8%A7%D8%A1+%D8%AD%D8%B1%DB%8C%D9%82%E2%80%AD/@35.7152459,51.4958816,16z/data=!4m14!1m7!3m6!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!2z2LTYsdqp2Kog2KLYtNqp2KfYsSDaqdmG2YbYr9mHINii2KrYtCDYp9uM2LHYp9mG24zYp9mGINmG2LXYqCDZiCDYqtin2YXbjNmGINiq2KzZh9uM2LLYp9iqINin2LnZhNin2YUg2Ygg2KfYt9mB2KfYoSDYrdix24zZgg!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw!3m5!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw?entry=ttu" target="_blank">
-                <img src="{{Vite::asset('resources/images/map.jpg')}}" class="w-full rounded-lg" alt="">
-            </a>
         </div>
     </div>
 </div>
