@@ -17,9 +17,10 @@ $(document).ready(function () {
         rtl: true,
         loop: true,
         margin: 10,
-        autoplay: true,
+        autoplay: false,
         autoplayTimeout: 3000,
         autoplayHoverPause: true,
+        dots: false,
         responsive: {
             0: {
                 items: 1

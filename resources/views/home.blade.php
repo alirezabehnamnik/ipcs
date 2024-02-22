@@ -54,10 +54,8 @@
                         </div>
                     </div>
                     <button class="button-spin counterclockwise z-20">
-                        <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-                            fill="none" viewBox="0 0 8 14">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
+                        <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
                         </svg>
                     </button>
                 </div>
@@ -116,156 +114,265 @@
             </div>
         </div>
         <button class="button-spin counterclockwise z-20">
-            <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-                fill="none" viewBox="0 0 8 14">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
+            <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 1 1.3 6.326a.91.91 0 0 0 0 1.348L7 13" />
             </svg>
         </button>
     </div>
 
 </div>
 
-<div class="main relative my-24 h-screen spacer-image">
-<div class="spacer absolute"></div>
-<div class="relative content-center z-10 py-48">
-    <div class="p-10 bg-neutral-600/50 rounded-3xl shadow-lg absolute mx-24 w-3/6">
-        <div class="text-2xl mb-10 title-design"> آشکارکننده آتش </div>
-        <p class="text-center">
-            توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش.
-            <br>
-            توضیحات درباره ما آشکارکننده آتش. توضیحات درباره ما آشکارکننده آتش.توضیحات درباره ما آشکارکننده آتش.توضیحات درباره ما آشکارکننده آتش.
-        </p>
+
+<div class="container-fluid mx-auto p-14 mt-48 bg-neutral-800">
+    <div class="container mx-auto">
+        <div class="inline-flex items-center justify-center text-white mb-4 pb-10 title-design">
+            <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+            </svg>
+            <div>
+                <span class="text-2xl text-red-300 font-medium pl-12">
+                    دسته بندی
+                </span>
+                <br>
+                محصولات
+            </div>
+        </div>
+        <div class="mx-24 grid grid-cols-8 gap-4">
+            <div></div>
+            <div></div>
+            <a href="#" class="product-cat">
+                <img src="{{Vite::asset('resources/images/p1.png')}}" width="126" alt="">
+                <div class="bg-neutral-900/30 p-1"> کپسول کوچک </div>
+            </a>
+            <a href="#" class="product-cat">
+                <img src="{{Vite::asset('resources/images/p2.png')}}" width="126" alt="">
+                <div class="bg-neutral-900/30 p-1"> کپسول متوسط </div>
+            </a>
+            <a href="#" class="product-cat">
+                <img src="{{Vite::asset('resources/images/p3.png')}}" width="126" alt="">
+                <div class="bg-neutral-900/30 p-1"> کپسول بزرگ </div>
+            </a>
+            <a href="#" class="product-cat">
+                <img src="{{Vite::asset('resources/images/p4.png')}}" width="126" alt="">
+                <div class="bg-neutral-900/30 p-1"> کپسول Co2 </div>
+            </a>
+        </div>
     </div>
 </div>
+
+<div class="main relative mb-24 h-screen spacer-image">
+    <div class="spacer absolute"></div>
+    <div class="relative content-center z-10 py-48">
+        <div class="p-10 bg-neutral-600/70 rounded-3xl shadow-lg absolute mx-24 w-5/12">
+            <div class="text-2xl mb-10 title-design"> آشکارکننده آتش </div>
+            <p class="text-right leading-9">
+                شرکت مهندسی آشکارکننده آتش ایرانیان (آکا انرژی) ، یک شرکت نوین و توسعه یافته در عرصه مشاوره، طراحی، نظارت، اجرا و تامین
+                تجهیزات آتش نشانی مورد تایید سازمان آتش نشانی میباشد که با کمک متخصصین توانا و به همراه مدیری مسئولیت پذیر توانسته است
+                در مدت زمانی کوتاه خود را به عنوان یکی از عناصر اصلی صنعت آتش نشانی تبدیل کند.
+                <br>
+                آکا انرژی نماینده انحصاری کپسول های خاموش
+                کننده هونامیک اعم از پودری (BC,ABC,CO2) و سیستم های اعلام حریق آدرس پذیر برند 507 که مورد تایید سازمان آتشنشانی می باشند.
+                <br>
+                شعار این مجموعه همواره سرعت ، دقت و کسب رضایت مشتری در ارائه خدمات و ارسال تجهیزات بوده و خواهد بود.
+            </p>
+        </div>
+    </div>
 </div>
 
 <div class="container mx-auto p-2 my-48">
-    <div class="inline-flex items-center justify-center text-3xl text-white mb-4 title-design">
+    <div class="inline-flex items-center justify-center text-white mb-4 title-design">
         <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m11.479 1.712 2.367 4.8a.532.532 0 0 0 .4.292l5.294.769a.534.534 0 0 1 .3.91l-3.83 3.735a.534.534 0 0 0-.154.473l.9 5.272a.535.535 0 0 1-.775.563l-4.734-2.49a.536.536 0 0 0-.5 0l-4.73 2.487a.534.534 0 0 1-.775-.563l.9-5.272a.534.534 0 0 0-.154-.473L2.158 8.48a.534.534 0 0 1 .3-.911l5.294-.77a.532.532 0 0 0 .4-.292l2.367-4.8a.534.534 0 0 1 .96.004Z"/>
         </svg>
-        برترین محصولات
+        <div>
+            <span class="text-2xl text-red-300 font-medium pl-12">
+                برترین
+            </span>
+            <br>
+            محصولات
+        </div>
     </div>
 
     <div class="items-slider owl-carousel owl-theme mt-10">
-        <div class="item p-3">
-            <div class="crproduct bg-neutral-800 rounded-3xl border-1 border-neutral-200 relative shadow-lg cursor-pointer hover:shadow-red-800/40">
-                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:1;" alt="">
-                <div class="image w-52 relative z-10 m-auto">
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
                 </div>
-                <div class="details py-6 px-2 grid grid-cols-3">
-                    <div class="col-span-2">
-                        <span class="text-lg"> نام محصول </span>
-                        <br>
-                        <span class="text-neutral-300"> کد محصول: AR46 </span>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
                     </div>
-                    <button type="button" class="text-red-700 border border-red-700 hover:bg-red-700 hover:text-white focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-full text-sm p-2 text-center inline-flex items-center dark:border-red-500 dark:text-red-500 dark:hover:text-white dark:focus:ring-red-800 dark:hover:bg-red-500">
-                        <svg class="w-4 h-4 m-auto" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 1 12c0 .5-.5 1-1 1H6a1 1 0 0 1-1-1L6 8h12Z"/>
-                        </svg>
-                    </button>
                 </div>
             </div>
         </div>
-        <div class="item p-3">
-            <div class="crproduct bg-neutral-800 rounded-3xl border-1 border-neutral-200 relative shadow-lg cursor-pointer hover:shadow-red-800/40">
-                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:1;" alt="">
-                <div class="image w-52 relative z-10 m-auto">
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/p2.png')}}" alt="p1">
                 </div>
-                <div class="details py-6 px-2 grid grid-cols-3">
-                    <div class="col-span-2">
-                        <span class="text-lg"> نام محصول </span>
-                        <br>
-                        <span class="text-neutral-300"> کد محصول: AR46 </span>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
                     </div>
-                    <button type="button" class="text-red-700 border border-red-700 hover:bg-red-700 hover:text-white focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-full text-sm p-2 text-center inline-flex items-center dark:border-red-500 dark:text-red-500 dark:hover:text-white dark:focus:ring-red-800 dark:hover:bg-red-500">
-                        <svg class="w-4 h-4 m-auto" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 1 12c0 .5-.5 1-1 1H6a1 1 0 0 1-1-1L6 8h12Z"/>
-                        </svg>
-                    </button>
                 </div>
             </div>
         </div>
-        <div class="item p-3">
-            <div class="crproduct bg-neutral-800 rounded-3xl border-1 border-neutral-200 relative shadow-lg cursor-pointer hover:shadow-red-800/40">
-                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:1;" alt="">
-                <div class="image w-52 relative z-10 m-auto">
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/p3.png')}}" alt="p1">
                 </div>
-                <div class="details py-6 px-2 grid grid-cols-3">
-                    <div class="col-span-2">
-                        <span class="text-lg"> نام محصول </span>
-                        <br>
-                        <span class="text-neutral-300"> کد محصول: AR46 </span>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
                     </div>
-                    <button type="button" class="text-red-700 border border-red-700 hover:bg-red-700 hover:text-white focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-full text-sm p-2 text-center inline-flex items-center dark:border-red-500 dark:text-red-500 dark:hover:text-white dark:focus:ring-red-800 dark:hover:bg-red-500">
-                        <svg class="w-4 h-4 m-auto" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 1 12c0 .5-.5 1-1 1H6a1 1 0 0 1-1-1L6 8h12Z"/>
-                        </svg>
-                    </button>
                 </div>
             </div>
         </div>
-        <div class="item p-3">
-            <div class="crproduct bg-neutral-800 rounded-3xl border-1 border-neutral-200 relative shadow-lg cursor-pointer hover:shadow-red-800/40">
-                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:1;" alt="">
-                <div class="image w-52 relative z-10 m-auto">
-                    <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
+                    <img src="{{Vite::asset('resources/images/p4.png')}}" alt="p1">
                 </div>
-                <div class="details py-6 px-2 grid grid-cols-3">
-                    <div class="col-span-2">
-                        <span class="text-lg"> نام محصول </span>
-                        <br>
-                        <span class="text-neutral-300"> کد محصول: AR46 </span>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
                     </div>
-                    <button type="button" class="text-red-700 border border-red-700 hover:bg-red-700 hover:text-white focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-full text-sm p-2 text-center inline-flex items-center dark:border-red-500 dark:text-red-500 dark:hover:text-white dark:focus:ring-red-800 dark:hover:bg-red-500">
-                        <svg class="w-4 h-4 m-auto" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 1 12c0 .5-.5 1-1 1H6a1 1 0 0 1-1-1L6 8h12Z"/>
-                        </svg>
-                    </button>
                 </div>
             </div>
         </div>
-        <div class="item p-3">
-            <div class="crproduct bg-neutral-800 rounded-3xl border-1 border-neutral-200 relative shadow-lg cursor-pointer hover:shadow-red-800/40">
-                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:1;" alt="">
-                <div class="image w-52 relative z-10 m-auto">
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
                 </div>
-                <div class="details py-6 px-2 grid grid-cols-3">
-                    <div class="col-span-2">
-                        <span class="text-lg"> نام محصول </span>
-                        <br>
-                        <span class="text-neutral-300"> کد محصول: AR46 </span>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
                     </div>
-                    <button type="button" class="text-red-700 border border-red-700 hover:bg-red-700 hover:text-white focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-full text-sm p-2 text-center inline-flex items-center dark:border-red-500 dark:text-red-500 dark:hover:text-white dark:focus:ring-red-800 dark:hover:bg-red-500">
-                        <svg class="w-4 h-4 m-auto" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 1 12c0 .5-.5 1-1 1H6a1 1 0 0 1-1-1L6 8h12Z"/>
-                        </svg>
-                    </button>
                 </div>
             </div>
         </div>
-        <div class="item p-3">
-            <div class="crproduct bg-neutral-800 rounded-3xl border-1 border-neutral-200 relative shadow-lg cursor-pointer hover:shadow-red-800/40">
-                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:1;" alt="">
-                <div class="image w-52 relative z-10 m-auto">
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
                 </div>
-                <div class="details py-6 px-2 grid grid-cols-3">
-                    <div class="col-span-2">
-                        <span class="text-lg"> نام محصول </span>
-                        <br>
-                        <span class="text-neutral-300"> کد محصول: AR46 </span>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
                     </div>
-                    <button type="button" class="text-red-700 border border-red-700 hover:bg-red-700 hover:text-white focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-full text-sm p-2 text-center inline-flex items-center dark:border-red-500 dark:text-red-500 dark:hover:text-white dark:focus:ring-red-800 dark:hover:bg-red-500">
-                        <svg class="w-4 h-4 m-auto" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 1 12c0 .5-.5 1-1 1H6a1 1 0 0 1-1-1L6 8h12Z"/>
-                        </svg>
-                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="crproduct bg-neutral-800 border-1 border-neutral-200 relative shadow-lg p-4">
+                <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt="">
+                <div class="image w-64 relative z-10 m-auto">
+                    <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
+                </div>
+                <div class="details pt-6 pb-4 px-2">
+                    <span>
+                        کپسول Co2 بزرگ مدل B896
+                    </span>
+                </div>
+                <div class="show relative">
+                    <div class="absolute w-full items-center flex justify-between">
+                        <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                            مشاهده محصول
+                        </a>
+                        <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                            B896
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                            </svg>
+                        </span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -321,11 +428,17 @@
 
 <div class="container-fluid mx-auto p-14 mt-48 bg-neutral-700/60">
     <div class="container mx-auto">
-        <div class="inline-flex items-center justify-center text-3xl text-white mb-8 title-design">
+        <div class="inline-flex items-center justify-center text-white mb-8 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
                 <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13v-3a9 9 0 1 0-18 0v3m2-3h3v7H3a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm11 0h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3v-7Z"/>
             </svg>
-            راه های ارتباطی
+            <div>
+                <span class="text-2xl text-red-300 font-medium pl-12">
+                    راه های ارتباط
+                </span>
+                <br>
+                با ما
+            </div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-12 gap-2 text-white">
@@ -400,6 +513,24 @@
                             </div>
                         </div>
                     </div>
+                    <div class="inline-flex mt-6">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                                </svg>
+
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                ایمیل
+                            </div>
+                            <div class="text-lg font-bold">
+                                Ashkar.atash@yahoo.com
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 <hr class="w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
                 <div class="grid grid-cols-3 gap-2 my-8">
@@ -451,6 +582,21 @@
                             </div>
                             <a href="#" class="text-lg font-bold">
                                 Ashkaratash
+                            </a>
+                        </div>
+                    </div>
+                    <div class="inline-flex mt-6">
+                        <div>
+                            <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
+                                <img src="{{Vite::asset('resources/images/instagram-icon.png')}}" class="w-6" alt="">
+                            </div>
+                        </div>
+                        <div class="mr-2 ltr">
+                            <div class="text-sm mb-1">
+                                اینستاگرام
+                            </div>
+                            <a href="#" class="text-lg font-bold">
+                                Aka.energy
                             </a>
                         </div>
                     </div>

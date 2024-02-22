@@ -69,7 +69,7 @@ body {
     border-radius: 50px;
     filter: drop-shadow(0 10px 25px rgba(238, 39, 58, 0.25));
     background-image: linear-gradient(-135deg, #ff0000 -20%, rgba(0, 255, 147, 0) 64%);
-    padding: 10px;
+    padding: 20px;
 }
 
 .carousel-text {
@@ -109,7 +109,7 @@ body {
 
 .spacer {
     background-color: #000;
-    opacity: 0.8;
+    opacity: 0.5;
     width: 100%;
     height: 100%;
     padding: 10px;
@@ -126,15 +126,33 @@ body {
         width: 100%;
         height: 100%;
         /* background-image: -webkit-linear-gradient(225deg,rgba(33,35,65,0),#212341 50%); */
-        background-image: -moz-linear-gradient(225deg,rgba(33,35,65,0),#212341 70%);
-        background-image: -o-linear-gradient(225deg,rgba(33,35,65,0),#212341 70%);
-        background-image: linear-gradient(225deg, rgba(33, 35, 65, 0), #171717 70%);
+        background-image: -moz-linear-gradient(225deg,rgba(33,35,65,0),#212341 75%);
+        background-image: -o-linear-gradient(225deg,rgba(33,35,65,0),#212341 75%);
+        background-image: linear-gradient(225deg, rgba(33, 35, 65, 0), #171717 75%);
         position: absolute;
     }
 }
 
 .crproduct {
+    border-radius: 35px;
+    transition: all 0.3s ease-in-out;
+    .image {
         transition: all 0.3s ease-in-out;
+    }
+    .show {
+        transition: all 0.3s ease-in-out;
+        opacity: 0;
+    }
+}
+
+.crproduct:hover {
+    .image {
+        filter: blur(6px);
+    }
+    .show {
+        opacity: 1;
+    }
+    padding-bottom: 50px;
 }
 
 .footer {
@@ -204,6 +222,44 @@ body {
 
 .footer-list a:hover {
     color: rgb(194, 50, 50);
+}
+
+.product-cat {
+    background: url(../images/bg-product-cat3.png) 0 0 no-repeat;
+    -webkit-background-size: 100% 100%;
+    -moz-background-size: 100% 100%;
+    -o-background-size: 100% 100%;
+    background-size: 100% 100%;
+    -webkit-border-radius: 500px;
+    -moz-border-radius: 500px;
+    border-radius: 500px;
+    padding: 10px 0px 25px;
+    margin-top: 30px;
+    text-align: center;
+    div {
+        border-bottom-left-radius: 500px;
+        border-bottom-right-radius: 500px;
+    }
+    img {
+        top: 0;
+        left: 50%;
+        -webkit-transform: translate(0%, -15px);
+        -moz-transform: translate(0%, -15px);
+        -ms-transform: translate(0%, -15px);
+        -o-transform: translate(0%, -15px);
+        transform: translate(0%, -15px);
+        width: 126px;
+        height: 126px;
+        margin: auto;
+        transition: all ease-in-out 0.3s;
+        &:hover {
+            -webkit-transform: translate(0%, -30px);
+            -moz-transform: translate(0%, -30px);
+            -ms-transform: translate(0%, -30px);
+            -o-transform: translate(0%, -30px);
+            transform: translate(0%, -30px);
+        }
+    }
 }
 
 
