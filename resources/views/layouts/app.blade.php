@@ -23,8 +23,8 @@
         <div class="z-20 overflow-hidden" id="header">
             <nav class="absolute w-full md:w-4/5 left-0 right-0 m-auto z-40 top-0 hidden" id="fade">
                 <div class="md:hidden max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2">
-                    <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
-                        <img src="{{Vite::asset('resources/images/logo-128.png')}}" class="h-8" alt="{{env('APP_NAME')}}">
+                    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+                        <img src="{{Vite::asset('resources/images/logo.png')}}" class="h-8" alt="{{env('APP_NAME')}}">
                         <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">{{env('APP_NAME')}}</span>
                     </a>
                     <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
@@ -78,7 +78,7 @@
                     </div>
                     <div class="hidden md:flex items-center justify-end">
                         <a href="#" class="mr-8 order-1">
-                            <img src="{{Vite::asset('resources/images/logo-128.png')}}" class="h-16" alt="{{env('APP_NAME')}}">
+                            <img src="{{Vite::asset('resources/images/logo.png')}}" class="h-16" alt="{{env('APP_NAME')}}">
                         </a>
                         <a href="tel:+9821123456" class="relative inline-flex text-white items-center bg-neutral-800 rounded-full p-2">
                             <span class="absolute right-0 -top-1 flex h-3 w-3">
@@ -152,7 +152,7 @@
                 </div>
                 <div class="hidden md:flex items-center justify-end">
                     <a href="#" class="mr-8 order-1">
-                        <img src="{{Vite::asset('resources/images/logo-128.png')}}" class="h-16" alt="{{env('APP_NAME')}}">
+                        <img src="{{Vite::asset('resources/images/logo.png')}}" class="h-16" alt="{{env('APP_NAME')}}">
                     </a>
                     <a href="tel:+9821123456" class="relative inline-flex text-white items-center bg-neutral-800 rounded-full p-2">
                         <span class="absolute right-0 -top-1 flex h-3 w-3">

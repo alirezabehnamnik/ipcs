@@ -34,6 +34,27 @@ $(document).ready(function () {
         }
     });
 
+    $('.gallery-slider').owlCarousel({
+        rtl: true,
+        loop: true,
+        margin: 10,
+        autoplay: false,
+        autoplayTimeout: 3000,
+        autoplayHoverPause: true,
+        dots: false,
+        responsive: {
+            0: {
+                items: 1
+            },
+            600: {
+                items: 1
+            },
+            1000: {
+                items: 4
+            }
+        }
+    });
+
     $('.logo-slider').owlCarousel({
         rtl: true,
         loop: true,

@@ -155,6 +155,25 @@ body {
     padding-bottom: 50px;
 }
 
+.gallery {
+    transition: all 0.3s ease-in-out;
+    .image {
+        .show {
+            padding:0.7rem;
+            transition: all 0.3s ease-in-out;
+        }
+    }
+}
+
+.gallery:hover {
+    .image {
+        .show {
+            background-color: rgb(38 38 38 / 0.9);
+            padding-bottom: 4rem;
+        }
+    }
+}
+
 .footer {
     padding: 20px;
     width: 85%;
