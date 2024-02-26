@@ -18,6 +18,18 @@
 
 </head>
 <body class="dark bg-neutral-900">
+    <div class="loader-wrapper bg-neutral-900 text-center">
+        <div class="loader">
+            <!-- Your logo goes here -->
+            {{-- <img src="{{Vite::asset('resources/images/logo.png')}}" class="animate-pulse" alt="Website Logo"> --}}
+            <img src="{{Vite::asset('resources/images/logo-mixed.png')}}" class="w-8/12 m-auto" alt="Website Logo 1">
+            {{-- <img src="{{Vite::asset('resources/images/aka-logo.png')}}" width="196px" class="m-auto mt-4" alt="Website Logo 2"> --}}
+            <!-- Loading bar -->
+            <div class="w-96 relative m-auto">
+                <div class="loading-bar"></div>
+            </div>
+        </div>
+    </div>
     <div id="app">
         <img src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:-1;" alt="">
         <div class="z-20 overflow-hidden" id="header">
@@ -309,5 +321,29 @@
     </a>
 
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Simulate loading progress
+            let progress = 0;
+            let loadingBar = document.querySelector(".loading-bar");
+
+            let interval = setInterval(function () {
+                progress += 1;
+                loadingBar.style.width = progress + "%";
+
+                // When loading is complete
+                if (progress >= 100) {
+                    clearInterval(interval);
+                    // Hide loader and display content
+                    document.querySelector(".loader-wrapper").style.opacity = "0";
+                    setTimeout(function () {
+                        document.querySelector(".loader-wrapper").style.display = "none";
+                        // You can display your content here or redirect to another page
+                    }, 500); // Adjust delay (milliseconds)
+                    // You can display your content here or redirect to another page
+                }
+            }, 50); // Adjust loading speed (milliseconds)
+        });
+    </script>
 </body>
 </html>

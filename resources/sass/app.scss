@@ -146,9 +146,6 @@ body {
 }
 
 .crproduct:hover {
-    .image {
-        filter: blur(6px);
-    }
     .show {
         opacity: 1;
     }
@@ -271,14 +268,60 @@ body {
         height: 126px;
         margin: auto;
         transition: all ease-in-out 0.3s;
-        &:hover {
-            -webkit-transform: translate(0%, -30px);
-            -moz-transform: translate(0%, -30px);
-            -ms-transform: translate(0%, -30px);
-            -o-transform: translate(0%, -30px);
-            transform: translate(0%, -30px);
-        }
+
     }
+}
+
+.product-cat:hover img {
+    -webkit-transform: translate(0%, -30px);
+    -moz-transform: translate(0%, -30px);
+    -ms-transform: translate(0%, -30px);
+    -o-transform: translate(0%, -30px);
+    transform: translate(0%, -30px);
+}
+
+.loader-wrapper {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    transition: all ease-in-out 0.7s;
+}
+
+.loader {
+    position: relative;
+}
+
+
+.loading-bar {
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    height: 5px;
+    /* Height of the loading bar */
+    width: 0;
+    background-color: #e73333;
+    border-radius: 10px;
+    /* Loading bar color */
+}
+
+.logo-container {
+    flex: 1;
+    text-align: center;
+}
+
+
+.divider {
+    width: 2px;
+    height: 50px;
+    /* Adjust the height of the line */
+    /* Color of the divider line */
+    margin: 0 20px;
+    transform: rotate(25deg);
 }
 
 
