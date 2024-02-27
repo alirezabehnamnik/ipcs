@@ -23,10 +23,12 @@ $(document).ready(function () {
         dots: false,
         responsive: {
             0: {
-                items: 1
+                items: 1,
+                dots: true
             },
             600: {
-                items: 1
+                items: 1,
+                dots: true
             },
             1000: {
                 items: 5
@@ -44,10 +46,12 @@ $(document).ready(function () {
         dots: false,
         responsive: {
             0: {
-                items: 1
+                items: 1,
+                dots: true
             },
             600: {
-                items: 1
+                items: 1,
+                dots: true
             },
             1000: {
                 items: 4

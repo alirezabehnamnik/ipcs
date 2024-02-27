@@ -7,7 +7,11 @@ module.exports = {
         "./node_modules/flowbite/**/*.js"
     ],
     theme: {
-        extend: {},
+        extend: {
+            scale: {
+                '300': '3',
+            }
+        },
     },
     plugins: [
         require('flowbite/plugin')

@@ -2,7 +2,7 @@
 
 @section('content')
 
-<div class="container mx-auto mt-28 mb-44 md:shadow-lg">
+<div class="container mx-auto mt-28 mb-24 md:mb-44 md:shadow-lg">
     <div class="hidden md:block">
         <div class="grid grid-flow-row-dense grid-cols-1 md:grid-cols-4">
             <div class="text-white p-4 bg-neutral-700 rounded-r-lg relative" id="rightPanel">
@@ -123,7 +123,7 @@
 </div>
 
 
-<div class="container-fluid mx-auto p-14 mt-48 bg-neutral-800">
+<div class="container-fluid mx-auto p-14 md:mt-48 mt-0 bg-neutral-800">
     <div class="container mx-auto">
         <div class="inline-flex items-center justify-center text-white mb-4 pb-10 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
@@ -137,7 +137,7 @@
                 محصولات
             </div>
         </div>
-        <div class="mx-24 grid grid-cols-8 gap-4">
+        <div class="md:mx-24 mx-16 grid md:grid-cols-8 grid-cols-1 gap-4">
             <div></div>
             <div></div>
             <a href="#" class="product-cat">
@@ -162,12 +162,12 @@
 
 <div class="main relative h-screen spacer-image">
     <div class="spacer absolute"></div>
-    <div class="relative content-center z-10 py-48">
-        <div class="p-10 bg-neutral-600/70 rounded-3xl shadow-lg absolute mx-24 w-12/12">
+    <div class="relative content-center z-10 md:py-48 py-24">
+        <div class="md:p-10 p-2 bg-neutral-600/70 rounded-3xl shadow-lg absolute md:mx-24 mx-2 w-12/12">
             <div class="relative">
                 <div class="text-2xl mb-10 title-design"> آشکارکننده آتش ایرانیان </div>
-                <img src="{{Vite::asset('resources/images/aka-logo.png')}}" class="absolute left-0 top-0" width="256" class="m-auto" lt="">
-                <p class="text-center leading-9">
+                <img src="{{Vite::asset('resources/images/aka-logo.png')}}" class="md:absolute m-auto left-0 top-0" width="256" class="m-auto" lt="">
+                <p class="md:text-center text-right leading-9">
                     شرکت مهندسی آشکارکننده آتش ایرانیان (آکا انرژی) ، یک شرکت نوین و توسعه یافته در عرصه مشاوره، طراحی، نظارت، اجرا و
                     تامین
                     تجهیزات آتش نشانی مورد تایید سازمان آتش نشانی میباشد که با کمک متخصصین توانا و به همراه مدیری مسئولیت پذیر توانسته
@@ -185,7 +185,7 @@
     </div>
 </div>
 
-<div class="container-fluid mx-auto p-32 bg-neutral-800">
+<div class="container-fluid mx-auto md:p-32 p-14 bg-neutral-800">
     <div class="container mx-auto">
         <div class="inline-flex items-center justify-center text-white mb-4 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
@@ -589,7 +589,7 @@
 
 
 
-<div class="container-fluid mx-auto p-14 mt-48 bg-neutral-700/60">
+<div class="container-fluid mx-auto p-14 md:mt-48 mt-12 bg-neutral-700/60">
     <div class="container mx-auto">
         <div class="inline-flex items-center justify-center text-white mb-8 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
@@ -624,7 +624,7 @@
                     </div>
                 </div>
                 <hr class="w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
-                <div class="grid grid-cols-3 gap-2 my-8">
+                <div class="grid md:grid-cols-3 grid-cols-1 gap-2 my-8">
                     <div class="inline-flex">
                         <div>
                             <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
@@ -696,7 +696,7 @@
                     </div>
                 </div>
                 <hr class="w-48 h-1 mx-auto my-4 bg-neutral-100 border-0 rounded md:my-10 dark:bg-neutral-700">
-                <div class="grid grid-cols-3 gap-2 my-8">
+                <div class="grid md:grid-cols-3 grid-cols-1 gap-2 my-8">
                     <div class="inline-flex">
                         <div>
                             <div class="text-white bg-red-700 font-medium rounded-full text-sm p-2.5 text-center inline-flex items-center me-1">
@@ -765,9 +765,9 @@
                     </div>
                 </div>
             </div>
-            <div class="col-span-7 text-center">
+            <div class="col-span-7 text-center block overflow-hidden rounded-lg">
                 <a href="https://www.google.com/maps/place/%D8%B4%D8%B1%DA%A9%D8%AA+%D8%A2%D8%B4%DA%A9%D8%A7%D8%B1+%DA%A9%D9%86%D9%86%D8%AF%D9%87+%D8%A2%D8%AA%D8%B4+%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86+%D9%86%D8%B5%D8%A8+%D9%88+%D8%AA%D8%A7%D9%85%DB%8C%D9%86+%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA+%D8%A7%D8%B9%D9%84%D8%A7%D9%85+%D9%88+%D8%A7%D8%B7%D9%81%D8%A7%D8%A1+%D8%AD%D8%B1%DB%8C%D9%82%E2%80%AD/@35.7152459,51.4958816,16z/data=!4m14!1m7!3m6!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!2z2LTYsdqp2Kog2KLYtNqp2KfYsSDaqdmG2YbYr9mHINii2KrYtCDYp9uM2LHYp9mG24zYp9mGINmG2LXYqCDZiCDYqtin2YXbjNmGINiq2KzZh9uM2LLYp9iqINin2LnZhNin2YUg2Ygg2KfYt9mB2KfYoSDYrdix24zZgg!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw!3m5!1s0x3f8e1d2e479cbd7f:0xdb9cec0ee7f6943c!8m2!3d35.7160594!4d51.4957656!16s%2Fg%2F11k9jq_qyw?entry=ttu" target="_blank">
-                    <img src="{{Vite::asset('resources/images/map.jpg')}}" class="w-full rounded-lg" alt="">
+                    <img src="{{Vite::asset('resources/images/map.jpg')}}" class="w-full scale-300 md:scale-100" alt="">
                 </a>
             </div>
         </div>

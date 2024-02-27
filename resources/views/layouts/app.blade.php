@@ -212,8 +212,8 @@
 
         <div class="footer bg-neutral-800">
             <div class="container-fluid">
-                <div class="grid grid-cols-6 gap-4">
-                    <div class="col-span-2">
+                <div class="grid md:grid-cols-6 grid-cols-1 gap-4">
+                    <div class="md:col-span-2">
                         <div class="footer-title">
                         <span> دسترسی سریع </span>
                         </div>
@@ -244,9 +244,9 @@
                         </li>
                         </ul>
                     </div>
-                    <div class="col-span-2">
+                    <div class="md:col-span-2">
                         <div class="footer-title">
-                        <span> لینک های مفید </span>
+                            <span> لینک های مفید </span>
                         </div>
                         <ul class="footer-list">
                         <li>
@@ -283,30 +283,19 @@
                         </li>
                         </ul>
                     </div>
-                    <div class="col-end-7">
-                        <div class="logo-slider owl-carousel owl-theme text-center">
-                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/standard.png')}}" alt="p1"> </div>
-                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/firelogo.png')}}" alt="p1"> </div>
-                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/9001.png')}}" alt="p1"> </div>
-                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/10002.png')}}" alt="p1"> </div>
-                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/10004.png')}}" alt="p1"> </div>
-                            <div class="item w-48 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/13485.png')}}" alt="p1"> </div>
-                        </div>
+                    <div class="md:col-end-7 inline-flex">
+                        <div class="item w-64 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/standard.png')}}" alt="p1"> </div>
+                        <div class="item w-64 p-6 rounded-lg m-auto"> <img src="{{Vite::asset('resources/images/firelogo.png')}}" alt="p1"> </div>
                     </div>
                 </div>
                 <br>
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="flex inline-flex w-full bg-neutral-900 rounded-full p-2.5 justify-center">
-                            طراحی با
-                            <svg class="w-5 h-5 text-red-600 mx-2 animate-pulse" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="m12.7 20.7 6.2-7.1c2.7-3 2.6-6.5.8-8.7A5 5 0 0 0 16 3c-1.3 0-2.7.4-4 1.4A6.3 6.3 0 0 0 8 3a5 5 0 0 0-3.7 1.9c-1.8 2.2-2 5.8.8 8.7l6.2 7a1 1 0 0 0 1.4 0Z"/>
-                            </svg>
-                            توسط تیم
-                             <span class="text-red-600 mx-1"> آشکار کننده آتش </span>
-                            . تمامی حقوق محفوظ است.
-                        </div>
-                    </div>
+                <div class="w-full bg-neutral-900 rounded-full p-2.5 text-center">
+                    طراحی با
+                    <svg class="inline w-5 h-5 text-red-600 mx-2 animate-pulse" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="m12.7 20.7 6.2-7.1c2.7-3 2.6-6.5.8-8.7A5 5 0 0 0 16 3c-1.3 0-2.7.4-4 1.4A6.3 6.3 0 0 0 8 3a5 5 0 0 0-3.7 1.9c-1.8 2.2-2 5.8.8 8.7l6.2 7a1 1 0 0 0 1.4 0Z" />
+                    </svg>
+                    توسط تیم
+                    <span class="text-red-600 mx-1"> Reysin </span>
                 </div>
             </div>
         </div>
@@ -342,7 +331,7 @@
                     }, 500); // Adjust delay (milliseconds)
                     // You can display your content here or redirect to another page
                 }
-            }, 50); // Adjust loading speed (milliseconds)
+            }, 1); // Adjust loading speed (milliseconds)
         });
     </script>
 </body>
