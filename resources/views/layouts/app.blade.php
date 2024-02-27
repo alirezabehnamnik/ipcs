@@ -25,7 +25,7 @@
             <img src="{{Vite::asset('resources/images/logo-mixed.png')}}" class="w-8/12 m-auto" alt="Website Logo 1">
             {{-- <img src="{{Vite::asset('resources/images/aka-logo.png')}}" width="196px" class="m-auto mt-4" alt="Website Logo 2"> --}}
             <!-- Loading bar -->
-            <div class="w-96 relative m-auto">
+            <div class="md:w-96 w-48 relative m-auto">
                 <div class="loading-bar"></div>
             </div>
         </div>
@@ -36,7 +36,7 @@
             <nav class="absolute w-full md:w-4/5 left-0 right-0 m-auto z-40 top-0 hidden" id="fade">
                 <div class="md:hidden max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2">
                     <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
-                        <img src="{{Vite::asset('resources/images/logo.png')}}" class="h-8" alt="{{env('APP_NAME')}}">
+                        <img src="{{Vite::asset('resources/images/logo.png')}}" class="md:h-8 h-16" alt="{{env('APP_NAME')}}">
                         <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">{{env('APP_NAME')}}</span>
                     </a>
                     <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
@@ -331,7 +331,7 @@
                     }, 500); // Adjust delay (milliseconds)
                     // You can display your content here or redirect to another page
                 }
-            }, 1); // Adjust loading speed (milliseconds)
+            }, 50); // Adjust loading speed (milliseconds)
         });
     </script>
 </body>
