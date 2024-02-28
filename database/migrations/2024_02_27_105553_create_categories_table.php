@@ -13,6 +13,11 @@ return new class extends Migration
     {
         Schema::create('categories', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->string('prefix');
+            $table->string('image');
+            $table->unsignedInteger('order')->default(1);
+            $table->softDeletes();
             $table->timestamps();
         });
     }

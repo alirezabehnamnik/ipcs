@@ -37,7 +37,6 @@
                 <div class="md:hidden max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2">
                     <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
                         <img src="{{Vite::asset('resources/images/logo.png')}}" class="md:h-8 h-16" alt="{{env('APP_NAME')}}">
-                        <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">{{env('APP_NAME')}}</span>
                     </a>
                     <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
                         <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-neutral-500 rounded-lg md:hidden hover:bg-neutral-100 focus:outline-none focus:ring-2 focus:ring-neutral-200 dark:text-neutral-400 dark:hover:bg-neutral-700 dark:focus:ring-neutral-600" aria-controls="navbar-sticky" aria-expanded="false">
@@ -331,7 +330,7 @@
                     }, 500); // Adjust delay (milliseconds)
                     // You can display your content here or redirect to another page
                 }
-            }, 50); // Adjust loading speed (milliseconds)
+            }, 1); // Adjust loading speed (milliseconds)
         });
     </script>
 </body>

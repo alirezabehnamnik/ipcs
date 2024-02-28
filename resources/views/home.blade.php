@@ -137,25 +137,13 @@
                 محصولات
             </div>
         </div>
-        <div class="md:mx-24 mx-16 grid md:grid-cols-8 grid-cols-1 gap-4">
-            <div></div>
-            <div></div>
-            <a href="#" class="product-cat">
-                <img src="{{Vite::asset('resources/images/p1.png')}}" width="126" alt="">
-                <div class="bg-neutral-900/30 p-1"> کپسول کوچک </div>
-            </a>
-            <a href="#" class="product-cat">
-                <img src="{{Vite::asset('resources/images/p2.png')}}" width="126" alt="">
-                <div class="bg-neutral-900/30 p-1"> کپسول متوسط </div>
-            </a>
-            <a href="#" class="product-cat">
-                <img src="{{Vite::asset('resources/images/p3.png')}}" width="126" alt="">
-                <div class="bg-neutral-900/30 p-1"> کپسول بزرگ </div>
-            </a>
-            <a href="#" class="product-cat">
-                <img src="{{Vite::asset('resources/images/p4.png')}}" width="126" alt="">
-                <div class="bg-neutral-900/30 p-1"> کپسول Co2 </div>
-            </a>
+        <div class="md:mx-24 mx-16 flex flex-wrap justify-center">
+            @foreach ($categories as $cat)
+                <a href="{{route('showCat', ['prefix' => $cat->prefix])}}" class="product-cat m-2">
+                    <img src="{{Vite::asset('resources/images/cat/'.$cat->image)}}" width="126" alt="">
+                    <div class="bg-neutral-900/30 p-1"> {{$cat->name}} </div>
+                </a>
+            @endforeach
         </div>
     </div>
 </div>
@@ -201,188 +189,34 @@
         </div>
 
         <div class="items-slider owl-carousel owl-theme mt-10">
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
+            @foreach ($products as $prod)
+                <div class="item pb-10">
+                    <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
+                        <div class="image w-64 relative z-10 m-auto">
+                            <img src="{{Vite::asset('resources/images/product/'.$prod->image)}}" alt="p1">
+                        </div>
+                        <div class="details pt-6 pb-4 px-2 flex justify-between">
+                            <span>
+                                {{$prod->name}}
                             </span>
+                            <span class="text-sm text-gray-300/60"> {{$prod->weight}} کیلویی / <a href="" class="transition ease-in-out delay-100 text-red-500/60 hover:text-red-500"> {{$prod->Brand->name}} </a> </span>
+                        </div>
+                        <div class="show relative">
+                            <div class="absolute w-full items-center flex justify-between">
+                                <a href="{{route('showProd', ['id' => $prod->id])}}" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                                    مشاهده محصول
+                                </a>
+                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                                    {{$prod->prefix}}
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
+                                    </svg>
+                                </span>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p2.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p3.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p4.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item pb-10">
-                <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
-                    {{-- <img class="rounded-b-3xl" src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;right: 0;z-index:1;" alt=""> --}}
-                    <div class="image w-64 relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/p1.png')}}" alt="p1">
-                    </div>
-                    <div class="details pt-6 pb-4 px-2">
-                        <span>
-                            کپسول Co2 بزرگ مدل B896
-                        </span>
-                    </div>
-                    <div class="show relative">
-                        <div class="absolute w-full items-center flex justify-between">
-                            <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                مشاهده محصول
-                            </a>
-                            <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                B896
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-3 h-3">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            @endforeach
         </div>
     </div>
 </div>
@@ -405,139 +239,30 @@
         </div>
 
         <div class="gallery-slider owl-carousel owl-theme mt-10">
-            <div class="item">
-                <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
-                    <div class="image relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/gallery/1.jpg')}}" class="rounded-lg" alt="p1">
-                        <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
-                            <div class="p-2"> نمایشگاه بین المللی </div>
-                            <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
-                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                                    </svg>
-                                    تهران
-                                </span>
-                                <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                    مشاهده گالری
-                                </a>
+            @foreach ($galleries as $gal)
+                <div class="item">
+                    <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
+                        <div class="image relative z-10 m-auto">
+                            <img src="{{Vite::asset('resources/images/gallery/'.$gal->avatar)}}" class="rounded-lg" alt="p1">
+                            <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
+                                <div class="p-2"> {{$gal->name}} </div>
+                                <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
+                                    <span class="text-sm text-neutral-300/60 inline-flex items-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                                        </svg>
+                                        {{$gal->location}}
+                                    </span>
+                                    <a href="{{route('showGal', ['id' => $gal->id])}}" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
+                                        مشاهده گالری
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div class="item">
-                <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
-                    <div class="image relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/gallery/2.jpg')}}" class="rounded-lg" alt="p1">
-                        <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
-                            <div class="p-2"> نمایشگاه بین المللی </div>
-                            <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
-                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                                    </svg>
-                                    گیلان
-                                </span>
-                                <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                    مشاهده گالری
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item">
-                <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
-                    <div class="image relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/gallery/3.jpg')}}" class="rounded-lg" alt="p1">
-                        <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
-                            <div class="p-2"> نمایشگاه بین المللی </div>
-                            <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
-                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                                    </svg>
-                                    شیراز
-                                </span>
-                                <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                    مشاهده گالری
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item">
-                <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
-                    <div class="image relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/gallery/1.jpg')}}" class="rounded-lg" alt="p1">
-                        <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
-                            <div class="p-2"> نمایشگاه بین المللی </div>
-                            <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
-                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                                    </svg>
-                                    تهران
-                                </span>
-                                <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                    مشاهده گالری
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item">
-                <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
-                    <div class="image relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/gallery/1.jpg')}}" class="rounded-lg" alt="p1">
-                        <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
-                            <div class="p-2"> نمایشگاه بین المللی </div>
-                            <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
-                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                                    </svg>
-                                    تهران
-                                </span>
-                                <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                    مشاهده گالری
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item">
-                <div class="gallery relative shadow-lg rounded-lg cursor-pointer">
-                    <div class="image relative z-10 m-auto">
-                        <img src="{{Vite::asset('resources/images/gallery/1.jpg')}}" class="rounded-lg" alt="p1">
-                        <div class="show absolute bottom-0 w-full rounded-lg bg-neutral-800/80 overflow-hidden">
-                            <div class="p-2"> نمایشگاه بین المللی </div>
-                            <div class="absolute w-full items-center flex justify-between right-0 p-2 pt-4">
-                                <span class="text-sm text-neutral-300/60 inline-flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                                    </svg>
-                                    تهران
-                                </span>
-                                <a href="#" class="text-sm rounded-full transition ease-in-out delay-100 bg-red-700/30 hover:bg-red-700 px-4 py-2">
-                                    مشاهده گالری
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
+            @endforeach
         </div>
     </div>
 </div>

@@ -4,8 +4,24 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
+
 
 class Gallery extends Model
 {
     use HasFactory;
+
+    use SoftDeletes;
+
+    protected $table = 'galleries';
+
+    protected $dates = ['deleted_at'];
+
+    protected $fillable = [
+      'name','location','avatar', 'images', 'description'
+    ];
+
+    protected $casts = [
+        'images' => 'array'
+    ];
 }
