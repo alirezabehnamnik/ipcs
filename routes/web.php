@@ -20,4 +20,3 @@ Route::get('/', [App\Http\Controllers\HomeController::class, 'index'])->name('ho
 Route::get('/cat/{prefix}', [App\Http\Controllers\HomeController::class, 'showCat'])->name('showCat');
 Route::get('/prod/{id}', [App\Http\Controllers\HomeController::class, 'showProd'])->name('showProd');
 Route::get('/gal/{id}', [App\Http\Controllers\HomeController::class, 'showGal'])->name('showGal');
-// Route::get('/', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
