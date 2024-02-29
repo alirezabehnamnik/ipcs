@@ -44,7 +44,7 @@ class HomeController extends Controller
 
     public function showProd($id) {
         $data = Product::findOrFail($id);
-        abort(500);
+        return view('product', ['data' => $data]);
     }
 
     public function showGal($id) {
