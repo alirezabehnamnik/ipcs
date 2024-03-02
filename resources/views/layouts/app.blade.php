@@ -31,7 +31,9 @@
         </div>
     </div>
     <div id="app">
-        <img src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:-1;" alt="">
+        @if (!Route::is('home'))
+            <img src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:-1;" alt="">
+        @endif
         <div class="z-20 overflow-hidden" id="header">
             <nav class="absolute w-full md:w-4/5 left-0 right-0 m-auto z-40 top-0 hidden" id="fade">
                 <div class="md:hidden max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2">
