@@ -81,4 +81,47 @@ $(document).ready(function () {
             $('.backToTop').removeClass('backToTop-show');
         }
     });
+
+    document.querySelectorAll('.product-image-zoom').forEach(item => {
+        const img = item.querySelector('img');
+        const window = item.querySelector('.zoom-window');
+        const toggleBtn = item.querySelector('.zoom-toggle');
+        let zoomActive = false;
+
+        toggleBtn.addEventListener('click', () => {
+            zoomActive = !zoomActive;
+            if (zoomActive) {
+                window.style.display = 'block';
+                toggleBtn.classList.add('bg-red-900/70');
+            } else {
+                window.style.display = 'none';
+                toggleBtn.classList.remove('bg-red-900/70');
+            }
+        });
+
+        item.addEventListener('mousemove', (e) => {
+            if (zoomActive) {
+                const imgRect = img.getBoundingClientRect();
+                const x = e.clientX - imgRect.left;
+                const y = e.clientY - imgRect.top;
+
+                const bgPosX = `${(x / imgRect.width) * 100}%`;
+                const bgPosY = `${(y / imgRect.height) * 100}%`;
+
+                window.style.backgroundImage = `url(${img.src})`;
+                window.style.backgroundPosition = `${bgPosX} ${bgPosY}`;
+
+                window.style.display = 'block';
+            }
+        });
+
+        item.addEventListener('mouseleave', () => {
+            if (!zoomActive) {
+                const window = item.querySelector('.zoom-window');
+                window.style.display = 'none';
+            }
+        });
+    });
+
+
 });

@@ -31,7 +31,7 @@
         </div>
     </div>
     <div id="app">
-        @if (!Route::is('home'))
+        @if (Route::is('home'))
             <img src="{{Vite::asset('resources/images/wave.png')}}" width="100%" style="transform: rotate(180deg);position:absolute;top: 0;z-index:-1;" alt="">
         @endif
         <div class="z-20 overflow-hidden" id="header">
