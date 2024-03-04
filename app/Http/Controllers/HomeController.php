@@ -34,11 +34,12 @@ class HomeController extends Controller
     }
 
     public function showCat($prefix) {
-        $data = Category::where('prefix', $prefix)->get();
+        $cat = Category::where('prefix', $prefix)->first();
+        $data = Product::where('category_id', $cat->id)->get();
         if (!$data) {
             abort(404);
         } else {
-            abort(500);
+            return view('category', ['data' => $data, 'category' => $cat]);
         }
     }
 
