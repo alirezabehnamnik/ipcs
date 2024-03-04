@@ -53,7 +53,7 @@
                     <div class="col-span-2 hidden md:block items-center justify-between w-full md:flex md:w-auto" id="navbar-sticky">
                         <ul class="flex flex-col p-4 bg-neutral-800 md:bg-transparent md:p-0 mt-4 font-medium border border-neutral-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:border-neutral-700">
                             <li>
-                                <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/') ? 'dark:text-red-500' : '' }}">
+                                <a href="{{route('home')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/') ? 'dark:text-red-500' : '' }}">
                                     <svg class="w-5 h-5 ml-2 {{ Request::is('/') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8v10a1 1 0 0 0 1 1h4v-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5h4a1 1 0 0 0 1-1V8M1 10l9-9 9 9"/>
                                     </svg>
