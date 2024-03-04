@@ -51,6 +51,6 @@ class HomeController extends Controller
 
     public function showGal($id) {
         $data = Gallery::findOrFail($id);
-        abort(500);
+        return view('gallery', ['data' => $data]);
     }
 }
