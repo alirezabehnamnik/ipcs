@@ -98,6 +98,7 @@ $(document).ready(function () {
         const img = item.querySelector('img');
         const window = item.querySelector('.zoom-window');
         const toggleBtn = item.querySelector('.zoom-toggle');
+        const zoomFactor = 2; // Adjust the zoom factor as needed
         let zoomActive = false;
 
         toggleBtn.addEventListener('click', () => {
@@ -116,12 +117,15 @@ $(document).ready(function () {
                 const imgRect = img.getBoundingClientRect();
                 const x = e.clientX - imgRect.left;
                 const y = e.clientY - imgRect.top;
+                const newX = x * zoomFactor;
+                const newY = y * zoomFactor;
 
-                const bgPosX = `${(x / imgRect.width) * 100}%`;
-                const bgPosY = `${(y / imgRect.height) * 100}%`;
+                const bgPosX = `${(newX / imgRect.width) * 100}%`;
+                const bgPosY = `${(newY / imgRect.height) * 100}%`;
 
                 window.style.backgroundImage = `url(${img.src})`;
                 window.style.backgroundPosition = `${bgPosX} ${bgPosY}`;
+                window.style.backgroundSize = `${imgRect.width * zoomFactor}px ${imgRect.height * zoomFactor}px`;
 
                 window.style.display = 'block';
             }
@@ -129,11 +133,11 @@ $(document).ready(function () {
 
         item.addEventListener('mouseleave', () => {
             if (!zoomActive) {
-                const window = item.querySelector('.zoom-window');
                 window.style.display = 'none';
             }
         });
     });
+
 
 
 });

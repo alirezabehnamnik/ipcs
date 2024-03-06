@@ -18,6 +18,13 @@
     <div class="grid grid-cols-4 gap-4">
         @foreach ($data as $v)
             <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
+                <div class="absolute top-4 right-4">
+                    @if ($v->stock)
+                        <span class="bg-green-100 text-green-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-green-900 dark:text-green-300"> موجود در انبار </span>
+                    @else
+                        <span class="bg-red-100 text-red-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-red-900 dark:text-red-300"> ناموجود </span>
+                    @endif
+                </div>
                 <div class="image w-64 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/product/'.$v->image)}}" alt="p1">
                 </div>

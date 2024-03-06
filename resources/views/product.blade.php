@@ -21,7 +21,7 @@
             <hr class="h-px mt-4 mb-2 bg-neutral-200 border-0 dark:bg-neutral-700">
             <span class="text-neutral-300/60">
                 <div> دسته بندی </div>
-                <a href="#" class="text-red-500"> {{$data->Category->name}} </a>
+                <a href="{{route('showCat', ['prefix' => $data->Category->prefix])}}" class="text-red-500"> {{$data->Category->name}} </a>
             </span>
             <div class="rounded-2xl text-sm bg-neutral-600/60 p-6 mt-8 shadow-lg">
                 <span class="text-neutral-300/60 items-center inline-flex w-full mb-4">
@@ -51,7 +51,6 @@
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7">
                     <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
                 </svg>
-
             </button>
             <div class="zoom-window"></div>
         </div>
@@ -94,6 +93,13 @@
         @foreach ($products as $prod)
             <div class="item pb-10">
                 <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
+                    <div class="absolute top-4 right-4">
+                        @if ($prod->stock)
+                            <span class="bg-green-100 text-green-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-green-900 dark:text-green-300"> موجود در انبار </span>
+                        @else
+                            <span class="bg-red-100 text-red-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-red-900 dark:text-red-300"> ناموجود </span>
+                        @endif
+                    </div>
                     <div class="image w-64 relative z-10 m-auto">
                         <img src="{{Vite::asset('resources/images/product/'.$prod->image)}}" alt="p1">
                     </div>
