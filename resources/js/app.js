@@ -69,6 +69,18 @@ $(document).ready(function () {
         items: 1,
     });
 
+    $('.gal-admin-slider').owlCarousel({
+        rtl: true,
+        loop: false,
+        margin: 10,
+        autoplay: true,
+        autoplayTimeout: 3000,
+        autoplayHoverPause: true,
+        nav: false,
+        dots: false,
+        items: 1,
+    });
+
     $('#fade').fadeIn(1500);
 
       $(window).on('scroll', function(){
