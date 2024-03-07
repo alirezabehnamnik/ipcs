@@ -25,33 +25,16 @@
                         </svg>
                     </button>
                     <div class="inner-carousel">
-                        <div>
-                            <h4 style="display:none; text-align: center;">نام کپسول 1</h4>
+                        @foreach ($slider as $slide)
                             <div>
-                                <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/01-1.png" class="w-6/12 md:w-full m-auto" alt="">
+                                <h4 style="display:none; text-align: center;"> {{$slide->name}} </h4>
+                                <div>
+                                    <img src="{{Vite::asset('resources/images/product/'.$slide->image)}}" class="w-6/12 md:w-full m-auto" alt="">
+                                </div>
+                                <p style="display: none;">{{$slide->description}}</p>
+                                <a class="hidden" href="{{route('showProd', ['id' => $slide->id])}}"></a>
                             </div>
-                            <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                            و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </p>
-                            <a class="hidden" href="https://google.com"></a>
-                        </div>
-                        <div>
-                            <h4 style="display:none; text-align: center;">نام کپسول 2</h4>
-                            <div>
-                                <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/003.png" class="w-6/12 md:w-full m-auto" alt="">
-                            </div>
-                            <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                            و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 2</p>
-                            <a class="hidden" href="https://google2.com"></a>
-                        </div>
-                        <div>
-                            <h4 style="display:none; text-align: center;">نام کپسول 3</h4>
-                            <div>
-                                <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/004.png" class="w-6/12 md:w-full m-auto" alt="">
-                            </div>
-                            <p style="display: none;"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                            و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 3</p>
-                            <a class="hidden" href="https://google3.com"></a>
-                        </div>
+                        @endforeach
                     </div>
                     <button class="button-spin counterclockwise z-20">
                         <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">
@@ -70,48 +53,21 @@
             </svg>
         </button>
         <div class="inner-carousel p-2">
-            <div class="text-center">
-                <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> نام کپسول 1 </h4>
-                <div>
-                    <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/01-1.png" class="w-6/12 md:w-full m-auto" alt="">
+            @foreach ($slider as $slide)
+                <div class="text-center">
+                    <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> {{$slide->name}} </h4>
+                    <div>
+                        <img src="{{Vite::asset('resources/images/product/'.$slide->image)}}" class="w-6/12 md:w-full m-auto" alt="">
+                    </div>
+                    <p style="font-size: 0.6rem">{{$slide->description}}</p>
+                    <a style="font-size: 0.6rem;" href="href="{{route('showProd', ['id' => $slide->id])}}"" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
+                        <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
+                        </svg>
+                        مشاهده
+                    </a>
                 </div>
-                <p style="font-size: 0.6rem"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز </p>
-                <a style="font-size: 0.6rem;" href="#1" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
-                    <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                        <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
-                    </svg>
-                    مشاهده
-                </a>
-            </div>
-            <div class="text-center">
-                <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> نام کپسول 2 </h4>
-                <div>
-                    <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/003.png" class="w-6/12 md:w-full m-auto" alt="">
-                </div>
-                <p style="font-size: 0.6rem"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 2</p>
-                <a style="font-size: 0.6rem;" href="#1" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
-                    <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                        <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
-                    </svg>
-                    مشاهده
-                </a>
-            </div>
-            <div class="text-center">
-                <h4 class="text-base bg-neutral-800 text-center rounded-full shadow-lg"> نام کپسول 3 </h4>
-                <div>
-                    <img src="https://astra.ashkaratash.ir/wp-content/uploads/2023/12/004.png" class="w-6/12 md:w-full m-auto" alt="">
-                </div>
-                <p style="font-size: 0.6rem"> لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است چاپگرها و متون بلکه روزنامه
-                و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز 3</p>
-                <a style="font-size: 0.6rem;" href="#3" target="_blank" id="link" class="shadow-md px-2.5 py-1 mt-4 font-base text-center inline-flex items-center text-white bg-red-700 rounded-full hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800">
-                    <svg class="w-3 h-3 ml-2 text-neutral-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                        <path fill-rule="evenodd" d="M5 7.8C6.7 6.3 9.2 5 12 5s5.3 1.3 7 2.8a12.7 12.7 0 0 1 2.7 3.2c.2.2.3.6.3 1s-.1.8-.3 1a2 2 0 0 1-.6 1 12.7 12.7 0 0 1-9.1 5c-2.8 0-5.3-1.3-7-2.8A12.7 12.7 0 0 1 2.3 13c-.2-.2-.3-.6-.3-1s.1-.8.3-1c.1-.4.3-.7.6-1 .5-.7 1.2-1.5 2.1-2.2Zm7 7.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd"/>
-                    </svg>
-                    مشاهده
-                </a>
-            </div>
+            @endforeach
         </div>
         <button class="button-spin counterclockwise z-20">
             <svg class="w-6 h-6 text-neutral-500 hover:text-white transition ease-in-out delay-150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 8 14">

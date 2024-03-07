@@ -19,7 +19,7 @@ class Product extends Model
     protected $dates = ['deleted_at'];
 
     protected $fillable = [
-      'category_id','brand_id','prefix', 'name', 'image', 'description', 'weight', 'stock'
+      'category_id','brand_id','prefix', 'name', 'image', 'description', 'weight', 'stock', 'slider', 'top'
     ];
 
     public function Category()

@@ -118,6 +118,18 @@ class AdminController extends Controller
         return redirect()->back();
     }
 
+    public function productSlider($id) {
+        $data = Product::findOrFail($id);
+        $data->update(['slider' => !$data->slider]);
+        return redirect()->back();
+    }
+
+    public function productTop($id) {
+        $data = Product::findOrFail($id);
+        $data->update(['top' => !$data->top]);
+        return redirect()->back();
+    }
+
     public function productAdd() {
         $category = Category::get();
         $brand = Brand::get();

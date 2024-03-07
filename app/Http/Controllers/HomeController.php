@@ -28,9 +28,10 @@ class HomeController extends Controller
     public function index()
     {
         $categories = Category::get();
-        $products = Product::get();
+        $products = Product::where('top', 1)->get();
+        $slider = Product::where('slider', 1)->get();
         $galleries = Gallery::get();
-        return view('home', ['categories' => $categories, 'products' => $products, 'galleries' => $galleries]);
+        return view('home', ['categories' => $categories, 'products' => $products, 'galleries' => $galleries, 'slider' => $slider]);
     }
 
     public function showCat($prefix) {

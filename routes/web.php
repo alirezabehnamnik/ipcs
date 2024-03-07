@@ -34,6 +34,8 @@ Route::prefix('admin')->middleware('auth')->controller(App\Http\Controllers\Admi
     Route::prefix('product')->name('product.')->group(function () {
         Route::get('/', 'productShow')->name('index');
         Route::get('/stock/{id}', 'productStock')->name('stock');
+        Route::get('/slider/{id}', 'productSlider')->name('slider');
+        Route::get('/top/{id}', 'productTop')->name('top');
         Route::get('/add', 'productAdd')->name('add');
         Route::post('/addSave', 'productAddSave')->name('add.save');
         Route::get('/edit/{id}', 'productEdit')->name('edit');
