@@ -34,6 +34,27 @@ class HomeController extends Controller
         return view('home', ['categories' => $categories, 'products' => $products, 'galleries' => $galleries, 'slider' => $slider]);
     }
 
+    public function shop(Request $request)
+    {
+        $searchQuery = $request->input('query');
+
+        // If there's a search query, perform the search
+        if ($searchQuery) {
+            $products = Product::whereHas('category', function ($query) use ($searchQuery) {
+                                $query->where('name', 'like', "%$searchQuery%");
+                            })
+                            ->orWhere('prefix', 'like', "%$searchQuery%")
+                            ->orWhere('name', 'like', "%$searchQuery%")
+                            ->orWhere('description', 'like', "%$searchQuery%")
+                            ->get();
+        } else {
+            // If no search query, fetch all products
+            $products = Product::get();
+        }
+
+        return view('shop', ['products' => $products, 'query' => $searchQuery]);
+    }
+
     public function showCat($prefix) {
         $cat = Category::where('prefix', $prefix)->first();
         $data = Product::where('category_id', $cat->id)->get();

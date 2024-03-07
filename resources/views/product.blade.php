@@ -107,7 +107,7 @@
                         <span>
                             {{$prod->name}}
                         </span>
-                        <span class="text-sm text-gray-300/60"> {{$prod->weight}} لیتری / <a href="" class="transition ease-in-out delay-100 text-red-500/60 hover:text-red-500"> {{$prod->Brand->name}} </a> </span>
+                        <span class="text-sm text-gray-300/60"> {{$prod->weight}} لیتری / <a href="{{route('showCat', ['prefix' => $prod->prefix])}}" class="transition ease-in-out delay-100 text-red-500/60 hover:text-red-500"> {{$prod->Category->name}} </a> </span>
                     </div>
                     <div class="show relative">
                         <div class="absolute w-full items-center flex justify-between">
