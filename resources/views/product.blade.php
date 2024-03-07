@@ -46,7 +46,9 @@
             </div>
         </div>
         <div class="product-image-zoom w-full md:col-span-2 flex items-center">
-            <img src="{{Vite::asset('resources/images/product/'.$data->image)}}" class="h-96 m-auto" alt="">
+            <div class="w-80 m-auto">
+                <img src="{{Vite::asset('resources/images/product/'.$data->image)}}" class="" alt="">
+            </div>
             <button class="zoom-toggle rounded-full p-2">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7">
                     <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
@@ -100,7 +102,7 @@
                             <span class="bg-red-100 text-red-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-red-900 dark:text-red-300"> ناموجود </span>
                         @endif
                     </div>
-                    <div class="image w-64 relative z-10 m-auto">
+                    <div class="image w-48 relative z-10 m-auto">
                         <img src="{{Vite::asset('resources/images/product/'.$prod->image)}}" alt="p1">
                     </div>
                     <div class="details pt-6 pb-4 px-2 flex justify-between">

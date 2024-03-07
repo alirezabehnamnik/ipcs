@@ -25,14 +25,14 @@
                         <span class="bg-red-100 text-red-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-red-900 dark:text-red-300"> ناموجود </span>
                     @endif
                 </div>
-                <div class="image w-64 relative z-10 m-auto">
+                <div class="image w-48 relative z-10 m-auto">
                     <img src="{{Vite::asset('resources/images/product/'.$v->image)}}" alt="p1">
                 </div>
                 <div class="details pt-6 pb-4 px-2 flex justify-between">
                     <span>
                         {{$v->name}}
                     </span>
-                    <span class="text-sm text-gray-300/60"> {{$prod->weight}} لیتری / <a href="{{route('showCat', ['prefix' => $prod->prefix])}}" class="transition ease-in-out delay-100 text-red-500/60 hover:text-red-500"> {{$prod->Category->name}} </a> </span>
+                    <span class="text-sm text-gray-300/60"> {{$v->weight}} لیتری / <a href="{{route('showCat', ['prefix' => $v->prefix])}}" class="transition ease-in-out delay-100 text-red-500/60 hover:text-red-500"> {{$v->Category->name}} </a> </span>
                 </div>
                 <div class="show relative">
                     <div class="absolute w-full items-center flex justify-between">

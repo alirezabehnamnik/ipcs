@@ -95,8 +95,8 @@
         </div>
         <div class="md:mx-24 mx-16 flex flex-wrap justify-center">
             @foreach ($categories as $cat)
-                <a href="{{route('showCat', ['prefix' => $cat->prefix])}}" class="product-cat m-2">
-                    <img src="{{Vite::asset('resources/images/cat/'.$cat->image)}}" width="126" alt="">
+                <a href="{{route('showCat', ['prefix' => $cat->prefix])}}" class="product-cat w-32 m-2">
+                    <img src="{{Vite::asset('resources/images/cat/'.$cat->image)}}" alt="">
                     <div class="bg-neutral-900/30 p-1"> {{$cat->name}} </div>
                 </a>
             @endforeach
@@ -155,7 +155,7 @@
                                 <span class="bg-red-100 text-red-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-red-900 dark:text-red-300"> ناموجود </span>
                             @endif
                         </div>
-                        <div class="image w-64 relative z-10 m-auto">
+                        <div class="image w-48 relative z-10 m-auto">
                             <img src="{{Vite::asset('resources/images/product/'.$prod->image)}}" alt="p1">
                         </div>
                         <div class="details pt-6 pb-4 px-2 flex justify-between">
