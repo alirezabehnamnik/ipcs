@@ -104,7 +104,7 @@
     </div>
 </div>
 
-<div class="main relative h-screen spacer-image">
+<div id="aboutus" class="main relative h-screen spacer-image">
     <div class="spacer absolute"></div>
     <div class="relative content-center z-10 md:py-48 py-24">
         <div class="md:p-10 p-2 bg-neutral-600/70 rounded-3xl shadow-lg absolute md:mx-24 mx-2 w-12/12">
@@ -185,7 +185,7 @@
 </div>
 
 
-<div class="container-fluid mx-auto p-14 ">
+<div id="gallery" class="container-fluid mx-auto p-14 ">
     <div class="container mx-auto">
         <div class="inline-flex items-center justify-center text-white mb-4 pb-10 title-design">
             <svg class="w-7 h-7 ml-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
@@ -277,7 +277,7 @@
 
 
 
-<div class="container-fluid mx-auto p-14 md:mt-48 mt-12 bg-neutral-700/60">
+<div id="contactus" class="container-fluid mx-auto p-14 md:mt-48 mt-12 bg-neutral-700/60">
     <div class="container mx-auto">
         <div class="inline-flex items-center justify-center text-white mb-8 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">

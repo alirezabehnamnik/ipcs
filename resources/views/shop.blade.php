@@ -26,7 +26,7 @@
             </div>
         </form>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+    <div class="main grid grid-cols-1 md:grid-cols-4 gap-4">
         @foreach ($products as $prod)
             <div>
                 <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">

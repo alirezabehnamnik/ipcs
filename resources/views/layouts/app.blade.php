@@ -53,7 +53,7 @@
                     <div class="col-span-2 hidden md:block items-center justify-between w-full md:flex md:w-auto" id="navbar-sticky">
                         <ul class="flex flex-col p-4 bg-neutral-800 md:bg-transparent md:p-0 mt-4 font-medium border border-neutral-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:border-neutral-700">
                             <li>
-                                <a href="{{route('home')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/') ? 'dark:text-red-500' : '' }}">
+                                <a href="{{route('home')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Route::is('home') ? 'dark:text-red-500' : '' }}">
                                     <svg class="w-5 h-5 ml-2 {{ Request::is('/') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8v10a1 1 0 0 0 1 1h4v-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5h4a1 1 0 0 0 1-1V8M1 10l9-9 9 9"/>
                                     </svg>
@@ -61,7 +61,7 @@
                                 </a>
                             </li>
                             <li>
-                                <a href="{{route('shop')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/a') ? 'dark:text-red-500' : '' }}">
+                                <a href="{{route('shop')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Route::is('shop') ? 'dark:text-red-500' : '' }}">
                                     <svg class="w-5 h-5 ml-2 {{ Request::is('/a') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 20">
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm0 0h8m-8 0-1-4m9 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-9-4h10l2-7H3m2 7L3 4m0 0-.792-3H1"/>
                                     </svg>
@@ -69,8 +69,17 @@
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/c') ? 'dark:text-red-500' : '' }}">
-                                    <svg class="w-5 h-5 ml-2 {{ Request::is('/c') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
+                                <a href="#aboutus" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4">
+                                    <svg class="w-5 h-5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 19">
+                                        <path d="M14.5 0A3.987 3.987 0 0 0 11 2.1a4.977 4.977 0 0 1 3.9 5.858A3.989 3.989 0 0 0 14.5 0ZM9 13h2a4 4 0 0 1 4 4v2H5v-2a4 4 0 0 1 4-4Z"/>
+                                        <path d="M5 19h10v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2ZM5 7a5.008 5.008 0 0 1 4-4.9 3.988 3.988 0 1 0-3.9 5.859A4.974 4.974 0 0 1 5 7Zm5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm5-1h-.424a5.016 5.016 0 0 1-1.942 2.232A6.007 6.007 0 0 1 17 17h2a1 1 0 0 0 1-1v-2a5.006 5.006 0 0 0-5-5ZM5.424 9H5a5.006 5.006 0 0 0-5 5v2a1 1 0 0 0 1 1h2a6.007 6.007 0 0 1 4.366-5.768A5.016 5.016 0 0 1 5.424 9Z"/>
+                                    </svg>
+                                    درباره ما
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#gallery" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4">
+                                    <svg class="w-5 h-5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
                                         <path fill="currentColor" d="M13 5.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0ZM7.565 7.423 4.5 14h11.518l-2.516-3.71L11 13 7.565 7.423Z"/>
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 1H2a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1Z"/>
                                         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0ZM7.565 7.423 4.5 14h11.518l-2.516-3.71L11 13 7.565 7.423Z"/>
@@ -79,12 +88,11 @@
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/b') ? 'dark:text-red-500' : '' }}">
-                                    <svg class="w-5 h-5 ml-2 {{ Request::is('/b') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 19">
-                                        <path d="M14.5 0A3.987 3.987 0 0 0 11 2.1a4.977 4.977 0 0 1 3.9 5.858A3.989 3.989 0 0 0 14.5 0ZM9 13h2a4 4 0 0 1 4 4v2H5v-2a4 4 0 0 1 4-4Z"/>
-                                        <path d="M5 19h10v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2ZM5 7a5.008 5.008 0 0 1 4-4.9 3.988 3.988 0 1 0-3.9 5.859A4.974 4.974 0 0 1 5 7Zm5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm5-1h-.424a5.016 5.016 0 0 1-1.942 2.232A6.007 6.007 0 0 1 17 17h2a1 1 0 0 0 1-1v-2a5.006 5.006 0 0 0-5-5ZM5.424 9H5a5.006 5.006 0 0 0-5 5v2a1 1 0 0 0 1 1h2a6.007 6.007 0 0 1 4.366-5.768A5.016 5.016 0 0 1 5.424 9Z"/>
+                                <a href="#contactus" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4">
+                                    <svg class="w-5 h-5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13v-3a9 9 0 1 0-18 0v3m2-3h3v7H3a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm11 0h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3v-7Z"/>
                                     </svg>
-                                    درباره ما
+                                    تماس با ما
                                 </a>
                             </li>
                             @auth
@@ -153,24 +161,33 @@
                 <div class="col-span-2 hidden md:block items-center justify-between w-full md:flex md:w-auto" id="navbar-fixed">
                     <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-neutral-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:border-neutral-700">
                         <li>
-                            <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/') ? 'dark:text-red-500' : '' }}">
-                                <svg class="w-5 h-5 ml-2 {{ Request::is('/') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+                            <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Route::is('home') ? 'dark:text-red-500' : '' }}">
+                                <svg class="w-5 h-5 ml-2 {{ Route::is('home') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
                                     <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8v10a1 1 0 0 0 1 1h4v-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5h4a1 1 0 0 0 1-1V8M1 10l9-9 9 9"/>
                                 </svg>
                                 صفحه اصلی
                             </a>
                         </li>
                         <li>
-                            <a href="{{route('shop')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/a') ? 'dark:text-red-500' : '' }}">
-                                <svg class="w-5 h-5 ml-2 {{ Request::is('/a') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 20">
+                            <a href="{{route('shop')}}" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Route::is('shop') ? 'dark:text-red-500' : '' }}">
+                                <svg class="w-5 h-5 ml-2 {{ Route::is('shop') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 20">
                                     <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm0 0h8m-8 0-1-4m9 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-9-4h10l2-7H3m2 7L3 4m0 0-.792-3H1"/>
                                 </svg>
                                 فروشگاه
                             </a>
                         </li>
                         <li>
-                            <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/c') ? 'dark:text-red-500' : '' }}">
-                                <svg class="w-5 h-5 ml-2 {{ Request::is('/c') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
+                            <a href="#aboutus" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4">
+                                <svg class="w-5 h-5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 19">
+                                    <path d="M14.5 0A3.987 3.987 0 0 0 11 2.1a4.977 4.977 0 0 1 3.9 5.858A3.989 3.989 0 0 0 14.5 0ZM9 13h2a4 4 0 0 1 4 4v2H5v-2a4 4 0 0 1 4-4Z"/>
+                                    <path d="M5 19h10v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2ZM5 7a5.008 5.008 0 0 1 4-4.9 3.988 3.988 0 1 0-3.9 5.859A4.974 4.974 0 0 1 5 7Zm5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm5-1h-.424a5.016 5.016 0 0 1-1.942 2.232A6.007 6.007 0 0 1 17 17h2a1 1 0 0 0 1-1v-2a5.006 5.006 0 0 0-5-5ZM5.424 9H5a5.006 5.006 0 0 0-5 5v2a1 1 0 0 0 1 1h2a6.007 6.007 0 0 1 4.366-5.768A5.016 5.016 0 0 1 5.424 9Z"/>
+                                </svg>
+                                درباره ما
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#gallery" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4">
+                                <svg class="w-5 h-5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
                                     <path fill="currentColor" d="M13 5.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0ZM7.565 7.423 4.5 14h11.518l-2.516-3.71L11 13 7.565 7.423Z"/>
                                     <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 1H2a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1Z"/>
                                     <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0ZM7.565 7.423 4.5 14h11.518l-2.516-3.71L11 13 7.565 7.423Z"/>
@@ -179,12 +196,11 @@
                             </a>
                         </li>
                         <li>
-                            <a href="#" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4 {{ Request::is('/b') ? 'dark:text-red-500' : '' }}">
-                                <svg class="w-5 h-5 ml-2 {{ Request::is('/b') ? 'dark:text-red-500' : '' }}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 19">
-                                    <path d="M14.5 0A3.987 3.987 0 0 0 11 2.1a4.977 4.977 0 0 1 3.9 5.858A3.989 3.989 0 0 0 14.5 0ZM9 13h2a4 4 0 0 1 4 4v2H5v-2a4 4 0 0 1 4-4Z"/>
-                                    <path d="M5 19h10v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2ZM5 7a5.008 5.008 0 0 1 4-4.9 3.988 3.988 0 1 0-3.9 5.859A4.974 4.974 0 0 1 5 7Zm5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm5-1h-.424a5.016 5.016 0 0 1-1.942 2.232A6.007 6.007 0 0 1 17 17h2a1 1 0 0 0 1-1v-2a5.006 5.006 0 0 0-5-5ZM5.424 9H5a5.006 5.006 0 0 0-5 5v2a1 1 0 0 0 1 1h2a6.007 6.007 0 0 1 4.366-5.768A5.016 5.016 0 0 1 5.424 9Z"/>
+                            <a href="#contactus" class="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex py-2 px-2 text-white rounded dark:hover:text-red-500 p-4">
+                                <svg class="w-5 h-5 ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 18">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13v-3a9 9 0 1 0-18 0v3m2-3h3v7H3a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm11 0h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3v-7Z"/>
                                 </svg>
-                                درباره ما
+                                تماس با ما
                             </a>
                         </li>
                         @auth
@@ -334,12 +350,9 @@
                 </div>
                 <br>
                 <div class="w-full bg-neutral-900 rounded-full p-2.5 text-center">
-                    طراحی با
-                    <svg class="inline w-5 h-5 text-red-600 mx-2 animate-pulse" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="m12.7 20.7 6.2-7.1c2.7-3 2.6-6.5.8-8.7A5 5 0 0 0 16 3c-1.3 0-2.7.4-4 1.4A6.3 6.3 0 0 0 8 3a5 5 0 0 0-3.7 1.9c-1.8 2.2-2 5.8.8 8.7l6.2 7a1 1 0 0 0 1.4 0Z" />
-                    </svg>
-                    توسط تیم
-                    <span class="text-red-600 mx-1"> Reysin </span>
+                    طراحی توسط
+                    <a href="https://t.me/AlirezaTiG3R" target="_blank" class="text-red-500">Reysa</a>.
+                    تمامی حقوق محفوظ است.
                 </div>
             </div>
         </div>
