@@ -378,7 +378,7 @@
                                 ایمیل
                             </div>
                             <div class="text-lg font-bold">
-                                Ashkar.atash@yahoo.com
+                                info@Ashkaratash.ir
                             </div>
                         </div>
                     </div>
