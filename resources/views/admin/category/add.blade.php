@@ -18,7 +18,7 @@
     </div>
 @endif
 
-<div class="w-6/12 m-auto bg-white rounded-lg shadow dark:border md:mt-0 xl:p-0 dark:bg-neutral-800 dark:border-neutral-700">
+<div class="md:w-6/12 w-full m-auto bg-white rounded-lg shadow dark:border md:mt-0 xl:p-0 dark:bg-neutral-800 dark:border-neutral-700">
     <div class="p-6 space-y-4 md:space-y-6 sm:p-8">
         <h1 class="text-xl font-bold leading-tight tracking-tight text-neutral-900 md:text-2xl dark:text-white">
             افزودن دسته بندی
