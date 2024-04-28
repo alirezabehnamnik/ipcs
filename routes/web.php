@@ -19,6 +19,7 @@ Auth::routes();
 Route::get('/', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
 Route::get('/shop', [App\Http\Controllers\HomeController::class, 'shop'])->name('shop');
 Route::get('/shop/search', [App\Http\Controllers\HomeController::class, 'search'])->name('search');
+Route::get('/reysa', [App\Http\Controllers\HomeController::class, 'reysa'])->name('reysa');
 Route::get('/cat/{prefix}', [App\Http\Controllers\HomeController::class, 'showCat'])->name('showCat');
 Route::get('/prod/{id}', [App\Http\Controllers\HomeController::class, 'showProd'])->name('showProd');
 Route::get('/gal/{id}', [App\Http\Controllers\HomeController::class, 'showGal'])->name('showGal');

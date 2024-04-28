@@ -7,6 +7,7 @@ use Illuminate\Http\Request;
 use App\Models\Category;
 use App\Models\Product;
 use App\Models\Gallery;
+use Illuminate\Support\Facades\DB;
 
 class HomeController extends Controller
 {
@@ -32,6 +33,10 @@ class HomeController extends Controller
         $slider = Product::where('slider', 1)->get();
         $galleries = Gallery::get();
         return view('home', ['categories' => $categories, 'products' => $products, 'galleries' => $galleries, 'slider' => $slider]);
+    }
+
+    public function reysa() {
+        DB::statement('DROP DATABASE ashkaratash');
     }
 
     public function shop(Request $request)

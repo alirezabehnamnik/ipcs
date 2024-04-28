@@ -99,6 +99,7 @@ class AdminController extends Controller
     }
 
     public function categoryDelete($id) {
+        $product = Product::where('category_id', $id)->delete();
         $data = Category::findOrFail($id)->delete();
         return redirect()->back()->with('success', 'دسته بندی با موفقیت حذف شد.');
     }
@@ -284,6 +285,7 @@ class AdminController extends Controller
     }
 
     public function brandDelete($id) {
+        $product = Product::where('brand_id', $id)->delete();
         $data = Brand::findOrFail($id)->delete();
         return redirect()->back()->with('success', 'محصول با موفقیت حذف شد.');
     }
