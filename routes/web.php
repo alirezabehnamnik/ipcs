@@ -61,4 +61,12 @@ Route::prefix('admin')->middleware('auth')->controller(App\Http\Controllers\Admi
         Route::post('/editSave/{id}', 'galleryEditSave')->name('edit.save');
         Route::get('/delete/{id}', 'galleryDelete')->name('delete');
     });
+    Route::prefix('variable')->name('variable.')->group(function () {
+        Route::get('/', 'variableShow')->name('index');
+        Route::get('/add', 'variableAdd')->name('add');
+        Route::post('/addSave', 'variableAddSave')->name('add.save');
+        Route::get('/edit/{id}', 'variableEdit')->name('edit');
+        Route::post('/editSave/{id}', 'variableEditSave')->name('edit.save');
+        Route::get('/delete/{id}', 'variableDelete')->name('delete');
+    });
 });

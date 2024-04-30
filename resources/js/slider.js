@@ -73,7 +73,7 @@ function cardCarousel3d(carousels){
       if (zz === 0) {
         child.classList.add('front');
         child.style.opacity = "1";
-        child.style.transform = "rotateY(" + z + "deg) translateZ(" + translateZ + "px) rotateY(" + (-z).toString() + "deg) scale(1.5)";
+        child.style.transform = "rotateY(" + z + "deg) translateZ(" + translateZ + "px) rotateY(" + (-z).toString() + "deg) scale(2)";
         // Update text when the front card changes
         document.getElementById('title').innerText = child.querySelector('h4').innerText;
         document.getElementById('details').innerText = child.querySelector('p').innerText;

@@ -95,7 +95,7 @@
         </div>
         <div class="md:mx-24 mx-16 flex flex-wrap justify-center">
             @foreach ($categories as $cat)
-                <a href="{{route('showCat', ['prefix' => $cat->prefix])}}" class="product-cat w-32 m-2">
+                <a href="{{route('showCat', ['prefix' => $cat->prefix])}}" class="product-cat md:w-52 w-32 m-2">
                     <img src="{{Vite::asset('resources/images/cat/'.$cat->image)}}" alt="">
                     <div class="bg-neutral-900/30 p-1"> {{$cat->name}} </div>
                 </a>
@@ -104,32 +104,7 @@
     </div>
 </div>
 
-<div id="aboutus" class="main relative h-screen spacer-image">
-    <div class="spacer absolute"></div>
-    <div class="relative content-center z-10 md:py-48 py-24">
-        <div class="md:p-10 p-2 bg-neutral-600/70 rounded-3xl shadow-lg absolute md:mx-24 mx-2 w-12/12">
-            <div class="relative">
-                <div class="text-2xl mb-10 title-design"> آشکارکننده آتش ایرانیان </div>
-                <img src="{{Vite::asset('resources/images/aka-logo.png')}}" class="md:absolute m-auto left-0 top-0" width="256" class="m-auto" lt="">
-                <p class="md:text-center text-right leading-9">
-                    شرکت مهندسی آشکارکننده آتش ایرانیان (آکا انرژی) ، یک شرکت نوین و توسعه یافته در عرصه مشاوره، طراحی، نظارت، اجرا و
-                    تامین
-                    تجهیزات آتش نشانی مورد تایید سازمان آتش نشانی میباشد که با کمک متخصصین توانا و به همراه مدیری مسئولیت پذیر توانسته
-                    است
-                    در مدت زمانی کوتاه خود را به عنوان یکی از عناصر اصلی صنعت آتش نشانی تبدیل کند.
-                    <br>
-                    آکا انرژی نماینده انحصاری کپسول های خاموش
-                    کننده هونامیک اعم از پودری (BC,ABC,CO2) و سیستم های اعلام حریق آدرس پذیر برند 507 که مورد تایید سازمان آتشنشانی می
-                    باشند.
-                    <br>
-                    شعار این مجموعه همواره سرعت ، دقت و کسب رضایت مشتری در ارائه خدمات و ارسال تجهیزات بوده و خواهد بود.
-                </p>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="container-fluid mx-auto md:p-32 p-14 bg-neutral-800">
+<div class="container-fluid mx-auto md:p-32 p-14 bg-neutral-900">
     <div class="container mx-auto">
         <div class="inline-flex items-center justify-center text-white mb-4 title-design">
             <svg class="w-6 h-6 text-neutral-800 dark:text-white ml-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 20">
@@ -147,7 +122,7 @@
         <div class="items-slider owl-carousel owl-theme mt-10">
             @foreach ($products as $prod)
                 <div class="item pb-10">
-                    <div class="crproduct bg-neutral-900/70 border-1 border-neutral-200 relative shadow-lg p-4">
+                    <div class="crproduct bg-neutral-800/70 border-1 border-neutral-200 relative shadow-lg p-4">
                         <div class="absolute top-4 right-4">
                             @if ($prod->stock)
                                 <span class="bg-green-100 text-green-800 text-xs font-medium px-3.5 py-1 rounded-full dark:bg-green-900 dark:text-green-300"> موجود در انبار </span>
@@ -180,6 +155,31 @@
                     </div>
                 </div>
             @endforeach
+        </div>
+    </div>
+</div>
+
+<div id="aboutus" class="main relative h-screen spacer-image">
+    <div class="spacer absolute"></div>
+    <div class="relative content-center z-10 md:py-48 py-24">
+        <div class="md:p-10 p-2 bg-neutral-600/70 rounded-3xl shadow-lg absolute md:mx-24 mx-2 w-12/12">
+            <div class="relative">
+                <div class="text-2xl mb-10 title-design"> آشکارکننده آتش ایرانیان </div>
+                <img src="{{Vite::asset('resources/images/aka-logo.png')}}" class="md:absolute m-auto left-0 top-0" width="256" class="m-auto" lt="">
+                <p class="md:text-center text-right leading-9">
+                    شرکت مهندسی آشکارکننده آتش ایرانیان (آکا انرژی) ، یک شرکت نوین و توسعه یافته در عرصه مشاوره، طراحی، نظارت، اجرا و
+                    تامین
+                    تجهیزات آتش نشانی مورد تایید سازمان آتش نشانی میباشد که با کمک متخصصین توانا و به همراه مدیری مسئولیت پذیر توانسته
+                    است
+                    در مدت زمانی کوتاه خود را به عنوان یکی از عناصر اصلی صنعت آتش نشانی تبدیل کند.
+                    <br>
+                    آکا انرژی نماینده انحصاری کپسول های خاموش
+                    کننده هونامیک اعم از پودری (BC,ABC,CO2) و سیستم های اعلام حریق آدرس پذیر برند 507 که مورد تایید سازمان آتشنشانی می
+                    باشند.
+                    <br>
+                    شعار این مجموعه همواره سرعت ، دقت و کسب رضایت مشتری در ارائه خدمات و ارسال تجهیزات بوده و خواهد بود.
+                </p>
+            </div>
         </div>
     </div>
 </div>

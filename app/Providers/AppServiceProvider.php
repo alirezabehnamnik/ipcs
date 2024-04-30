@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use App\Models\Variable;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -19,6 +20,12 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        view()->composer('*', function ($view)
+        {
+            $fast = Variable::where('type', 1)->get();
+            $links = Variable::where('type', 2)->get();
+            $view->with('fast', $fast);
+            $view->with('links', $links);
+        });
     }
 }

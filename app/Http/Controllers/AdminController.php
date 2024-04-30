@@ -11,6 +11,7 @@ use App\Models\Product;
 use App\Models\Category;
 use App\Models\Brand;
 use App\Models\Gallery;
+use App\Models\Variable;
 
 class AdminController extends Controller
 {
@@ -403,6 +404,81 @@ class AdminController extends Controller
 
     public function galleryDelete($id) {
         $data = Gallery::findOrFail($id)->delete();
+        return redirect()->back()->with('success', 'محصول با موفقیت حذف شد.');
+    }
+
+
+
+    // Variable
+    public function variableShow() {
+        $data = Variable::get();
+        return view('admin.variable.index', ['data' => $data]);
+    }
+
+    public function variableAdd() {
+        return view('admin.variable.add');
+    }
+
+    public function variableAddSave(Request $request) {
+        // Validate the form data
+        $request->validate([
+            'title' => 'required|string',
+            'type' => 'required',
+            'value' => 'required|string',
+        ]);
+
+        try {
+            // Create a new gallery record
+            Variable::create([
+                'title' => $request->title,
+                'type' => $request->type,
+                'value' => $request->value,
+            ]);
+
+            // Redirect back with success message
+            return redirect()->back()->with('success', 'لینک با موفقیت افزوده شد.');
+        } catch (\Exception $e) {
+            // Log the error
+            \Log::error('Error occurred while adding gallery: ' . $e->getMessage());
+
+            // Redirect back with error message
+            return redirect()->back()->with('error', 'خطایی رخ داده است. لطفا دوباره تلاش کنید.');
+        }
+    }
+
+    public function variableEdit($id) {
+        $data = Variable::findOrFail($id);
+        return view('admin.variable.edit', ['data' => $data]);
+    }
+
+    public function variableEditSave(Request $request, $id)
+    {
+        $request->validate([
+            'title' => 'required|string',
+            'type' => 'required',
+            'value' => 'required|string',
+        ]);
+
+        try {
+            $gallery = Variable::findOrFail($id);
+
+            // Update gallery details
+            $gallery->title = $request->title;
+            $gallery->type = $request->type;
+            $gallery->value = $request->value;
+
+            // Save the gallery
+            $gallery->save();
+
+            return redirect()->back()->with('success', 'لینک با موفقیت ویرایش شد.');
+        } catch (\Exception $e) {
+            return redirect()->back()->with('error', 'خطا! لطفا مجددا تلاش کنید');
+        }
+
+    }
+
+    public function variableDelete($id) {
+        $data = Variable::findOrFail($id)->delete();
         return redirect()->back()->with('success', 'محصول با موفقیت حذف شد.');
     }
 }
