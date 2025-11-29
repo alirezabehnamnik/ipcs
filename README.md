@@ -1,66 +1,222 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<h1 align="center">🧯 IPCS – Industrial Product Catalog System</h1>
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <strong>A lightweight product catalog & gallery management system built with Laravel & MySQL.</strong><br>
+  <em>Published strictly as a portfolio project. Not licensed for commercial or production use.</em>
 </p>
 
-## About Laravel
+<p align="center">
+  <img src="https://img.shields.io/badge/Framework-Laravel-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-PHP%20%7C%20MySQL-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Frontend-Blade%20%7C%20Bootstrap-blueviolet?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Showcase%20Only-yellow?style=for-the-badge">
+  <img src="https://img.shields.io/badge/License-Portfolio%20Only-lightgrey?style=for-the-badge">
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📌 Overview
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**IPCS** is a product catalog web application designed for managing industrial items such as oxygen cylinders, CO₂ containers, powder/gas equipment, and related products.  
+The system includes product management, brand/category organization, galleries, and dynamic variables.
 
-## Learning Laravel
+This repository is published **exclusively as a portfolio sample** to demonstrate backend structure, database design, and Laravel-based development workflow.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+It is **not licensed for commercial, personal, or production use**.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ✨ Features
 
-## Laravel Sponsors
+### 🛒 Product Management
+- Categories & Brands  
+- Product details (name, image, description, weight, stock)  
+- Slider & featured product flags  
+- Category/brand relations with foreign keys  
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 🗂 Categories
+- Sortable categories using a display order field  
+- Unique prefixes for clean URL-friendly IDs  
 
-### Premium Partners
+### 🏭 Brands
+- Soft-delete support  
+- Brand association with products  
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 🖼 Gallery System
+- Manage exhibitions & galleries  
+- Multiple images per gallery  
 
-## Contributing
+### ⚙️ Variables System
+- Dynamic values for text, links, or configuration  
+- Useful for site-wide editable content  
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 🔧 Admin-focused Structure
+- Built with expandability in mind  
+- Simple CRUD architecture  
+- MySQL-based relational design  
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 🛠 Tech Stack
 
-## Security Vulnerabilities
+| Category      | Technology          |
+|--------------|---------------------|
+| Backend      | Laravel (PHP)       |
+| Frontend     | Blade, Bootstrap    |
+| Database     | MySQL               |
+| Encoding     | UTF8MB4 (Persian-safe) |
+| Environment  | Docker (dev only)   |
+| Language     | PHP 8               |
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 🧱 Architecture (Simplified)
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```text
+EGTI/
+ ├── app/
+ │   ├── Models/
+ │   ├── Http/
+ │   ├── Controllers/
+ │   └── Services/
+ ├── resources/
+ │   └── views/
+ ├── public/
+ ├── routes/
+ │   └── web.php
+ ├── database/
+ │   ├── migrations/
+ │   └── seeders/
+ ├── docker/
+ │   └── nginx.conf
+ ├── docker-compose.yml
+ ├── Dockerfile
+ ├── .env.example
+ ├── README.md
+ └── LICENSE
+```
+
+---
+
+## 🚀 Getting Started (Docker – Development Only)
+
+> This setup is for **local development / review only**,  
+> not intended for production deployment.
+
+### Requirements
+- Docker + Docker Compose  
+- Git  
+
+---
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/alirezabehnamnik/ipcs.git
+cd egti
+```
+
+---
+
+### 2️⃣ Create a new `.env` file
+
+```bash
+cp .env.example .env
+```
+
+---
+
+### 3️⃣ Start Docker stack
+
+```bash
+docker compose up -d --build
+```
+
+---
+
+### 4️⃣ Install dependencies
+
+```bash
+docker compose exec app composer install
+```
+
+---
+
+### 5️⃣ Generate application key
+
+```bash
+docker compose exec app php artisan key:generate
+```
+
+---
+
+### 6️⃣ Run migrations
+
+```bash
+docker compose exec app php artisan migrate --seed
+```
+
+If no seeders:
+
+```bash
+docker compose exec app php artisan migrate
+```
+
+---
+
+### 7️⃣ Access the application
+
+```
+http://localhost:8000
+```
+
+---
+
+## 📦 Optional Frontend
+
+```bash
+docker compose exec app npm install
+docker compose exec app npm run dev
+```
+
+---
+
+## 🧹 Useful Docker Commands
+
+```bash
+docker compose down
+docker compose down -v
+docker compose logs app
+docker compose logs web
+docker compose logs db
+```
+
+---
+
+## ⚠ License & Usage Restrictions
+
+This project is **NOT open-source**.  
+It is provided **strictly for portfolio use**.
+
+You may NOT:
+- Use commercially  
+- Deploy publicly  
+- Redistribute or sell the code  
+- Copy large parts  
+- Host tournaments  
+
+You MAY:
+- Read the code  
+- Learn from it  
+- Use for interviews  
+
+See `LICENSE` for details.
+
+---
+
+## 👤 Author
+
+**Alireza Behnamnik**  
+Full Stack Developer  
+Email: info@Alirezabehnamnik.com
+Portfolio: https://Alirezabehnamnik.com
